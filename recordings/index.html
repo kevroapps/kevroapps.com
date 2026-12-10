@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Recording List, Learn Islam for Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap">
+<style>
+:root{--bg:#FDF7EE;--card:#fff;--ink:#2A2622;--mut:#8A7D6E;--grn:#2E7D6F;
+--grnS:#E4F0ED;--ter:#C4643B;--terS:#F7E8DF;--line:#EADFD0;--warn:#B4451F}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1E211E;
+--card:#262B27;--ink:#EDE7DC;--mut:#A89B8A;--grn:#7FBCAE;--grnS:#2C3B37;
+--ter:#E09070;--terS:#3D2F27;--line:#3A3F3A;--warn:#E09070}}
+:root[data-theme=dark]{--bg:#1E211E;--card:#262B27;--ink:#EDE7DC;--mut:#A89B8A;
+--grn:#7FBCAE;--grnS:#2C3B37;--ter:#E09070;--terS:#3D2F27;--line:#3A3F3A;--warn:#E09070}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"Albert Sans",system-ui,sans-serif;
+margin:0;padding:2.5rem 1.25rem 5rem;line-height:1.6}
+.wrap{max-width:840px;margin:0 auto}
+h1{font-size:2rem;margin:0 0 .3rem}
+.sub{color:var(--mut);margin:0 0 1.5rem}
+.how{background:var(--grnS);border-radius:12px;padding:1.1rem 1.3rem;margin:0 0 1.5rem}
+.how h2{margin:0 0 .5rem;font-size:.95rem;text-transform:uppercase;
+letter-spacing:.06em;color:var(--grn)}
+.how ol{margin:0;padding-inline-start:1.2rem}
+.how li{margin-bottom:.35rem}
+.warn{background:var(--terS);border-inline-start:4px solid var(--warn);
+border-radius:0 10px 10px 0;padding:1rem 1.2rem;margin:0 0 2rem}
+.warn b{color:var(--warn)}
+.stats{display:flex;gap:1.75rem;flex-wrap:wrap;background:var(--card);
+border:1px solid var(--line);border-radius:10px;padding:1rem 1.25rem;margin-bottom:2rem}
+.stats b{display:block;font-size:1.3rem;color:var(--grn);font-variant-numeric:tabular-nums}
+.stats span{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+h2.sec{font-size:1.2rem;margin:2.5rem 0 .4rem;padding-bottom:.4rem;
+border-bottom:2px solid var(--line)}
+p.secnote{color:var(--mut);margin:0 0 1.2rem}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:1.1rem 1.3rem;margin-bottom:1rem}
+article.quran{border-inline-start:4px solid var(--grn)}
+article.hadith{border-inline-start:4px solid var(--ter)}
+header{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem}
+.file{font-family:ui-monospace,monospace;font-weight:700;background:var(--grnS);
+color:var(--grn);padding:.15rem .55rem;border-radius:6px;font-size:.85rem}
+.ref{font-weight:700}
+.chip{font-size:.68rem;padding:.1rem .5rem;border-radius:99px;font-weight:700;
+text-transform:uppercase;letter-spacing:.05em}
+.chip.draft{background:var(--terS);color:var(--ter)}
+.done{margin-inline-start:auto;font-size:.8rem;color:var(--mut);
+display:flex;gap:.35rem;align-items:center}
+.ar{font-family:Amiri,serif;font-size:2rem;line-height:2.1;text-align:right;
+margin:.4rem 0 .6rem}
+.ar.quiet{font-family:inherit;font-size:.85rem;text-align:left;
+color:var(--mut);font-style:italic}
+.tr{max-width:64ch}
+.meta{color:var(--mut);font-size:.82rem;margin-top:.5rem}
+.miss{background:var(--card);border:1px solid var(--line);border-radius:10px;
+padding:.6rem .9rem;margin-bottom:.5rem}
+.miss .ref{color:var(--warn)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:.7rem 0;
+border-bottom:1px solid var(--line);margin-bottom:1.5rem;display:flex;gap:.6rem;
+align-items:center;flex-wrap:wrap}
+.bar .count{font-weight:800;font-variant-numeric:tabular-nums;margin-inline-end:auto}
+.bar .track{flex-basis:100%;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:var(--grn);transition:width .3s}
+.bar button{font:inherit;font-size:.85rem;font-weight:700;border:1px solid var(--grn);
+color:var(--grn);background:var(--card);border-radius:99px;padding:.45rem .9rem;cursor:pointer;
+min-height:40px}
+.done{font-size:.95rem;font-weight:700;color:var(--ink);padding:.3rem .2rem;cursor:pointer}
+.done input{width:26px;height:26px;accent-color:var(--grn)}
+article.isdone{opacity:.55}
+article.isdone .done{color:var(--grn)}
+body.hide article.isdone{display:none}
+.rules li strong{color:var(--ter)}
+@media print{.bar{display:none}body{background:#fff}article{break-inside:avoid;border-color:#ccc}
+.how,.warn{border:1px solid #ccc}}
+</style></head><body>
+<div class="wrap">
+<h1>Recording List</h1>
+<p class="sub">Every Qur'an ayah and every hadith in all 100 lessons of Learn Islam
+for Kids: 112 Qur'an clips and 52 hadith clips. Jazaak Allaahu
+khayran for your time.</p>
+
+<div class="how">
+  <h2>How to record</h2>
+  <ol>
+    <li><strong>One recording per item.</strong> Name it with the green label,
+    for example <code>quran_001</code> or <code>hadith_01</code>. Any format is
+    fine, a phone voice memo works.</li>
+    <li>A quiet room matters far more than the microphone. Keep the phone the
+    same distance away for every clip.</li>
+    <li>Leave a second of silence at the start and the end. Trimming and levelling
+    are done afterwards, so a little extra silence is fine.</li>
+    <li>Read at a calm, measured pace. Children follow the Arabic on screen while
+    it plays.</li>
+    <li>Tick <strong>Recorded</strong> as you go. The ticks are saved on this
+    phone, so you can close the page and carry on another day.</li>
+    <li>Send the recordings back in batches whenever convenient, for example
+    after every 20. A retake simply replaces the earlier file.</li>
+  </ol>
+</div>
+
+<div class="how rules">
+  <h2>So nothing needs redoing</h2>
+  <ol>
+    <li><strong>Qur'an:</strong> start straight on the ayah. No ta'awwudh and no
+    basmalah before it, unless the item is the basmalah itself (that is quran_036,
+    Al-Fatihah 1:1).</li>
+    <li><strong>Qur'an:</strong> where an item covers several ayat, recite them
+    together as one recording.</li>
+    <li><strong>Hadith:</strong> read exactly the Arabic shown, nothing before it
+    and nothing after it. Do not add the chain or "qaala rasoolullaah" if it is
+    not written there.</li>
+    <li><strong>Both:</strong> stop on the last word as you naturally would in
+    recitation, with waqf.</li>
+  </ol>
+</div>
+
+<div class="bar">
+  <span class="count" id="count">0 of 164 recorded</span>
+  <button type="button" id="next">Next to record</button>
+  <button type="button" id="hide">Hide recorded</button>
+  <div class="track"><div class="fill" id="fill"></div></div>
+</div>
+
+<h2 class="sec">Qur'an, 112 recordings</h2>
+<p class="secnote">Recite from the mushaf. The Arabic is shown where the app has it.</p>
+<article class="quran" id="quran_001">
+  <header>
+    <span class="file">quran_001</span>
+    <span class="ref">Surah Al-Fatihah 1:2</span>
+    <label class="done"><input type="checkbox" data-file="quran_001"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</div>
+  <div class="tr">All praise is due to Allaah, Lord of the worlds.</div>
+  <div class="meta">Surah Al-Fatihah (1), ayah 2 &middot; used in Who is Allaah?</div>
+</article><article class="quran" id="quran_002">
+  <header>
+    <span class="file">quran_002</span>
+    <span class="ref">Surah Al-Baqarah 2:2</span>
+    <label class="done"><input type="checkbox" data-file="quran_002"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ</div>
+  <div class="tr">This is the Book about which there is no doubt, a guidance for those conscious of Allaah.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 2 &middot; used in What is the Qur&#x27;an?</div>
+</article><article class="quran" id="quran_003">
+  <header>
+    <span class="file">quran_003</span>
+    <span class="ref">Surah Al-Baqarah 2:97</span>
+    <label class="done"><input type="checkbox" data-file="quran_003"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ</div>
+  <div class="tr">Say: whoever is an enemy to Jibreel, then it is he who has brought it down to your heart by the permission of Allaah.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 97 &middot; used in What do the Angels do?</div>
+</article><article class="quran" id="quran_004">
+  <header>
+    <span class="file">quran_004</span>
+    <span class="ref">Surah Al-Baqarah 2:165</span>
+    <label class="done"><input type="checkbox" data-file="quran_004"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِّلَّهِ</div>
+  <div class="tr">And those who believe are stronger in love for Allaah.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 165 &middot; used in What does it mean to love Allaah?</div>
+</article><article class="quran" id="quran_005">
+  <header>
+    <span class="file">quran_005</span>
+    <span class="ref">Surah Al-Baqarah 2:197</span>
+    <label class="done"><input type="checkbox" data-file="quran_005"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَىٰ</div>
+  <div class="tr">And take provisions, but indeed, the best provision is Taqwa.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 197 &middot; used in What is Taqwa (Consciousness of Allaah)?</div>
+</article><article class="quran" id="quran_006">
+  <header>
+    <span class="file">quran_006</span>
+    <span class="ref">Surah Al-Baqarah 2:285</span>
+    <label class="done"><input type="checkbox" data-file="quran_006"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ</div>
+  <div class="tr">The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allaah, His angels, His books, and His messengers.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 285 &middot; used in What is Iman?</div>
+</article><article class="quran" id="quran_007">
+  <header>
+    <span class="file">quran_007</span>
+    <span class="ref">Surah Aal-Imran 3:19</span>
+    <label class="done"><input type="checkbox" data-file="quran_007"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ</div>
+  <div class="tr">Indeed, the religion in the sight of Allaah is Islam.</div>
+  <div class="meta">Surah Aal-Imran (3), ayah 19 &middot; used in What is Islam?</div>
+</article><article class="quran" id="quran_008">
+  <header>
+    <span class="file">quran_008</span>
+    <span class="ref">Surah Aal-Imran 3:31</span>
+    <label class="done"><input type="checkbox" data-file="quran_008"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ</div>
+  <div class="tr">Say: If you love Allaah, then follow me (Muhammad ﷺ), and Allaah will love you and forgive you your sins.</div>
+  <div class="meta">Surah Aal-Imran (3), ayah 31 &middot; used in What does it mean to love Allaah?</div>
+</article><article class="quran" id="quran_009">
+  <header>
+    <span class="file">quran_009</span>
+    <span class="ref">Surah Aal-Imran 3:102</span>
+    <label class="done"><input type="checkbox" data-file="quran_009"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ</div>
+  <div class="tr">O you who have believed, fear Allaah as He should be feared and do not die except as Muslims.</div>
+  <div class="meta">Surah Aal-Imran (3), ayah 102 &middot; used in What is Taqwa (Consciousness of Allaah)?</div>
+</article><article class="quran" id="quran_010">
+  <header>
+    <span class="file">quran_010</span>
+    <span class="ref">Surah An-Nisa 4:36</span>
+    <label class="done"><input type="checkbox" data-file="quran_010"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا</div>
+  <div class="tr">Worship Allaah and associate nothing with Him.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 36 &middot; used in What is Tawheed?</div>
+</article><article class="quran" id="quran_011">
+  <header>
+    <span class="file">quran_011</span>
+    <span class="ref">Surah An-Nisa 4:48</span>
+    <label class="done"><input type="checkbox" data-file="quran_011"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ</div>
+  <div class="tr">Indeed, Allaah does not forgive association with Him, but He forgives what is less than that for whom He wills.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 48 &middot; used in What is Shirk?</div>
+</article><article class="quran" id="quran_012">
+  <header>
+    <span class="file">quran_012</span>
+    <span class="ref">Surah An-Nisa 4:59</span>
+    <label class="done"><input type="checkbox" data-file="quran_012"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ</div>
+  <div class="tr">O you who have believed, obey Allaah and obey the Messenger.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 59 &middot; used in Why Should We Follow the Sunnah?</div>
+</article><article class="quran" id="quran_013">
+  <header>
+    <span class="file">quran_013</span>
+    <span class="ref">Surah Al-Hijr 15:9</span>
+    <label class="done"><input type="checkbox" data-file="quran_013"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</div>
+  <div class="tr">Indeed, it is We who sent down the reminder, and indeed, We will be its guardian.</div>
+  <div class="meta">Surah Al-Hijr (15), ayah 9 &middot; used in What is the Qur&#x27;an?</div>
+</article><article class="quran" id="quran_014">
+  <header>
+    <span class="file">quran_014</span>
+    <span class="ref">Surah Al-Hijr 15:26</span>
+    <label class="done"><input type="checkbox" data-file="quran_014"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَلَقَدْ خَلَقْنَا الْإِنسَانَ مِن صَلْصَالٍ مِّنْ حَمَإٍ مَّسْنُونٍ</div>
+  <div class="tr">And We did certainly create man out of clay from an altered black mud.</div>
+  <div class="meta">Surah Al-Hijr (15), ayah 26 &middot; used in Who Created Us?</div>
+</article><article class="quran" id="quran_015">
+  <header>
+    <span class="file">quran_015</span>
+    <span class="ref">Surah An-Nahl 16:36</span>
+    <label class="done"><input type="checkbox" data-file="quran_015"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ</div>
+  <div class="tr">And We certainly sent into every nation a messenger, saying: worship Allaah and avoid the taghut (false worship).</div>
+  <div class="meta">Surah An-Nahl (16), ayah 36 &middot; used in Who are the Messengers of Allaah?</div>
+</article><article class="quran" id="quran_016">
+  <header>
+    <span class="file">quran_016</span>
+    <span class="ref">Surah Ta-Ha 20:5</span>
+    <label class="done"><input type="checkbox" data-file="quran_016"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ</div>
+  <div class="tr">The Most Merciful rose over the Throne.</div>
+  <div class="meta">Surah Ta-Ha (20), ayah 5 &middot; used in Where is Allaah?</div>
+</article><article class="quran" id="quran_017">
+  <header>
+    <span class="file">quran_017</span>
+    <span class="ref">Surah Al-Mu&#x27;minun 23:99-100</span>
+    <label class="done"><input type="checkbox" data-file="quran_017"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">حَتَّىٰ إِذَا جَاءَ أَحَدَهُمُ الْمَوْتُ قَالَ رَبِّ ارْجِعُونِ ۝ لَعَلِّي أَعْمَلُ صَالِحًا فِيمَا تَرَكْتُ ۚ كَلَّا ۚ إِنَّهَا كَلِمَةٌ هُوَ قَائِلُهَا ۖ وَمِن وَرَائِهِم بَرْزَخٌ إِلَىٰ يَوْمِ يُبْعَثُونَ</div>
+  <div class="tr">Until, when death comes to one of them, he says: My Lord, send me back. That I might do righteousness in that which I left behind. No! It is only a word he is saying; and behind them is a barrier (Barzakh) until the Day they are resurrected.</div>
+  <div class="meta">Surah Al-Mu&#x27;minun (23), ayah 99 to 100 &middot; used in What happens after we die?</div>
+</article><article class="quran" id="quran_018">
+  <header>
+    <span class="file">quran_018</span>
+    <span class="ref">Surah Luqman 31:13</span>
+    <label class="done"><input type="checkbox" data-file="quran_018"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ</div>
+  <div class="tr">O my son, do not associate anything with Allaah. Indeed, association with Him is great injustice.</div>
+  <div class="meta">Surah Luqman (31), ayah 13 &middot; used in What is Shirk?</div>
+</article><article class="quran" id="quran_019">
+  <header>
+    <span class="file">quran_019</span>
+    <span class="ref">Surah As-Sajdah 32:17</span>
+    <label class="done"><input type="checkbox" data-file="quran_019"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَاءً بِمَا كَانُوا يَعْمَلُونَ</div>
+  <div class="tr">No soul knows what has been hidden for them of comfort for eyes as reward for what they used to do.</div>
+  <div class="meta">Surah As-Sajdah (32), ayah 17 &middot; used in What is Jannah (Paradise)?</div>
+</article><article class="quran" id="quran_020">
+  <header>
+    <span class="file">quran_020</span>
+    <span class="ref">Surah Al-Ahzab 33:40</span>
+    <label class="done"><input type="checkbox" data-file="quran_020"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ</div>
+  <div class="tr">Muhammad is not the father of any of your men, but he is the Messenger of Allaah and the seal of the prophets.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 40 &middot; used in Who is Prophet Muhammad ﷺ?</div>
+</article><article class="quran" id="quran_021">
+  <header>
+    <span class="file">quran_021</span>
+    <span class="ref">Surah Saba 34:28</span>
+    <label class="done"><input type="checkbox" data-file="quran_021"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِّلنَّاسِ بَشِيرًا وَنَذِيرًا</div>
+  <div class="tr">And We have not sent you except comprehensively to mankind, as a bringer of good tidings and a warner.</div>
+  <div class="meta">Surah Saba (34), ayah 28 &middot; used in Who is Prophet Muhammad ﷺ?</div>
+</article><article class="quran" id="quran_022">
+  <header>
+    <span class="file">quran_022</span>
+    <span class="ref">Surah Az-Zumar 39:53</span>
+    <label class="done"><input type="checkbox" data-file="quran_022"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا</div>
+  <div class="tr">Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allaah. Indeed, Allaah forgives all sins.</div>
+  <div class="meta">Surah Az-Zumar (39), ayah 53 &middot; used in What is Tawbah (Repentance)?</div>
+</article><article class="quran" id="quran_023">
+  <header>
+    <span class="file">quran_023</span>
+    <span class="ref">Surah Ghafir 40:60</span>
+    <label class="done"><input type="checkbox" data-file="quran_023"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ</div>
+  <div class="tr">And your Lord said: Call upon Me, I will respond to you.</div>
+  <div class="meta">Surah Ghafir (40), ayah 60 &middot; used in What is Dua (Supplication)?</div>
+</article><article class="quran" id="quran_024">
+  <header>
+    <span class="file">quran_024</span>
+    <span class="ref">Surah Ash-Shura 42:13</span>
+    <label class="done"><input type="checkbox" data-file="quran_024"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">شَرَعَ لَكُم مِّنَ الدِّينِ مَا وَصَّىٰ بِهِ نُوحًا وَالَّذِي أَوْحَيْنَا إِلَيْكَ وَمَا وَصَّيْنَا بِهِ إِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَىٰ</div>
+  <div class="tr">He has ordained for you of religion what He enjoined upon Nuh and that which We have revealed to you and what We enjoined upon Ibrahim and Musa and Isa.</div>
+  <div class="meta">Surah Ash-Shura (42), ayah 13 &middot; used in What are the other books Allaah sent?</div>
+</article><article class="quran" id="quran_025">
+  <header>
+    <span class="file">quran_025</span>
+    <span class="ref">Surah Muhammad 47:19</span>
+    <label class="done"><input type="checkbox" data-file="quran_025"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ</div>
+  <div class="tr">So know that La ilaha illallaah (there is no god worthy of worship except Allaah).</div>
+  <div class="meta">Surah Muhammad (47), ayah 19 &middot; used in What is the Shahadah?</div>
+</article><article class="quran" id="quran_026">
+  <header>
+    <span class="file">quran_026</span>
+    <span class="ref">Surah Adh-Dhariyat 51:56</span>
+    <label class="done"><input type="checkbox" data-file="quran_026"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ</div>
+  <div class="tr">And I did not create the jinn and mankind except to worship Me.</div>
+  <div class="meta">Surah Adh-Dhariyat (51), ayah 56 &middot; used in Why Did Allaah Create Us?</div>
+</article><article class="quran" id="quran_027">
+  <header>
+    <span class="file">quran_027</span>
+    <span class="ref">Surah Al-Qamar 54:49</span>
+    <label class="done"><input type="checkbox" data-file="quran_027"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ</div>
+  <div class="tr">Indeed, all things We created with Qadr (predestination).</div>
+  <div class="meta">Surah Al-Qamar (54), ayah 49 &middot; used in What is Qadr (Divine Decree)?</div>
+</article><article class="quran" id="quran_028">
+  <header>
+    <span class="file">quran_028</span>
+    <span class="ref">Surah Al-Hashr 59:7</span>
+    <label class="done"><input type="checkbox" data-file="quran_028"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا</div>
+  <div class="tr">And whatever the Messenger has given you, take it. And what he has forbidden you from, refrain from it.</div>
+  <div class="meta">Surah Al-Hashr (59), ayah 7 &middot; used in Why Should We Follow the Sunnah?</div>
+</article><article class="quran" id="quran_029">
+  <header>
+    <span class="file">quran_029</span>
+    <span class="ref">Surah At-Talaq 65:3</span>
+    <label class="done"><input type="checkbox" data-file="quran_029"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ</div>
+  <div class="tr">And whoever relies upon Allaah, then He is sufficient for him.</div>
+  <div class="meta">Surah At-Talaq (65), ayah 3 &middot; used in What is Tawakkul (Reliance on Allaah)?</div>
+</article><article class="quran" id="quran_030">
+  <header>
+    <span class="file">quran_030</span>
+    <span class="ref">Surah At-Tahrim 66:6</span>
+    <label class="done"><input type="checkbox" data-file="quran_030"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">عَلَيْهَا مَلَائِكَةٌ غِلَاظٌ شِدَادٌ لَّا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ</div>
+  <div class="tr">Over which are angels, harsh and severe; they do not disobey Allaah in what He commands them but do what they are commanded.</div>
+  <div class="meta">Surah At-Tahrim (66), ayah 6 &middot; used in Who are the Angels?</div>
+</article><article class="quran" id="quran_031">
+  <header>
+    <span class="file">quran_031</span>
+    <span class="ref">Surah Al-Mulk 67:16</span>
+    <label class="done"><input type="checkbox" data-file="quran_031"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَأَمِنتُم مَّن فِي السَّمَاءِ أَن يَخْسِفَ بِكُمُ الْأَرْضَ</div>
+  <div class="tr">Do you feel secure that He who is above the heaven would not cause the earth to swallow you?</div>
+  <div class="meta">Surah Al-Mulk (67), ayah 16 &middot; used in Where is Allaah?</div>
+</article><article class="quran" id="quran_032">
+  <header>
+    <span class="file">quran_032</span>
+    <span class="ref">Surah Al-Infitar 82:10-12</span>
+    <label class="done"><input type="checkbox" data-file="quran_032"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِنَّ عَلَيْكُمْ لَحَافِظِينَ ۝ كِرَامًا كَاتِبِينَ ۝ يَعْلَمُونَ مَا تَفْعَلُونَ</div>
+  <div class="tr">And indeed, over you are keepers, noble and recording. They know whatever you do.</div>
+  <div class="meta">Surah Al-Infitar (82), ayah 10 to 12 &middot; used in What do the Angels do?</div>
+</article><article class="quran" id="quran_033">
+  <header>
+    <span class="file">quran_033</span>
+    <span class="ref">Surah Al-Alaq 96:1-2</span>
+    <label class="done"><input type="checkbox" data-file="quran_033"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ</div>
+  <div class="tr">Read in the name of your Lord who created. Created man from a clinging substance.</div>
+  <div class="meta">Surah Al-Alaq (96), ayah 1 to 2 &middot; used in Who Created Us?</div>
+</article><article class="quran" id="quran_034">
+  <header>
+    <span class="file">quran_034</span>
+    <span class="ref">Surah Az-Zalzalah 99:7-8</span>
+    <label class="done"><input type="checkbox" data-file="quran_034"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ</div>
+  <div class="tr">So whoever does an atom&#x27;s weight of good will see it. And whoever does an atom&#x27;s weight of evil will see it.</div>
+  <div class="meta">Surah Az-Zalzalah (99), ayah 7 to 8 &middot; used in What is the Day of Judgment?</div>
+</article><article class="quran" id="quran_035">
+  <header>
+    <span class="file">quran_035</span>
+    <span class="ref">Surah Al-Ikhlas 112:1-4</span>
+    <label class="done"><input type="checkbox" data-file="quran_035"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</div>
+  <div class="tr">Say: He is Allaah, the One. Allaah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent.</div>
+  <div class="meta">Surah Al-Ikhlas (112), ayah 1 to 4 &middot; used in Who is Allaah?</div>
+</article><article class="quran" id="quran_036">
+  <header>
+    <span class="file">quran_036</span>
+    <span class="ref">Surah Al-Fatihah 1:1</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_036"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <div class="tr">In the name of Allaah, the Most Merciful, the Bestower of Mercy.</div>
+  <div class="meta">Surah Al-Fatihah (1), ayah 1 &middot; used in Allaah is Ar-Rahmaan and Ar-Raheem</div>
+</article><article class="quran" id="quran_037">
+  <header>
+    <span class="file">quran_037</span>
+    <span class="ref">Surah Al-Fatihah 1:4</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_037"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَالِكِ يَوْمِ الدِّينِ</div>
+  <div class="tr">Master of the Day of Judgment.</div>
+  <div class="meta">Surah Al-Fatihah (1), ayah 4 &middot; used in Allaah is Al-Malik, the King</div>
+</article><article class="quran" id="quran_038">
+  <header>
+    <span class="file">quran_038</span>
+    <span class="ref">Surah Al-Fatihah 1:5</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_038"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</div>
+  <div class="tr">You alone we worship, and You alone we ask for help.</div>
+  <div class="meta">Surah Al-Fatihah (1), ayah 5 &middot; used in Who do we ask for help?</div>
+</article><article class="quran" id="quran_039">
+  <header>
+    <span class="file">quran_039</span>
+    <span class="ref">Surah Al-Baqarah 2:6</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_039"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الَّذِينَ كَفَرُوا سَوَاءٌ عَلَيْهِمْ أَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ</div>
+  <div class="tr">As for those who reject faith, it is the same to them whether you warn them or do not warn them, they will not believe.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 6 &middot; used in What is Kufr (Disbelief)?</div>
+</article><article class="quran" id="quran_040">
+  <header>
+    <span class="file">quran_040</span>
+    <span class="ref">Surah Al-Baqarah 2:152</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_040"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ</div>
+  <div class="tr">So remember Me, and I will remember you. Be grateful to Me and do not deny Me.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 152 &middot; used in How do we thank Allaah?</div>
+</article><article class="quran" id="quran_041">
+  <header>
+    <span class="file">quran_041</span>
+    <span class="ref">Surah Al-Baqarah 2:155-156</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_041"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ</div>
+  <div class="tr">Give glad tidings to the patient, who when a calamity strikes them say: indeed we belong to Allaah, and to Him we return.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 155 to 156 &middot; used in Patience with what Allaah decrees</div>
+</article><article class="quran" id="quran_042">
+  <header>
+    <span class="file">quran_042</span>
+    <span class="ref">Surah Al-Baqarah 2:216</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_042"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ</div>
+  <div class="tr">Perhaps you dislike a thing and it is good for you.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 216 &middot; used in Allaah is Al-Hakeem, the All Wise</div>
+</article><article class="quran" id="quran_043">
+  <header>
+    <span class="file">quran_043</span>
+    <span class="ref">Surah Al-Baqarah 2:222</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_043"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ</div>
+  <div class="tr">Indeed, Allaah loves those who turn to Him in repentance.</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 222 &middot; used in Allaah is Al-Ghafoor and At-Tawwab</div>
+</article><article class="quran" id="quran_044">
+  <header>
+    <span class="file">quran_044</span>
+    <span class="ref">Surah Al-Baqarah 2:255</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_044"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ</div>
+  <div class="tr">Who is there that can intercede with Him except by His permission?</div>
+  <div class="meta">Surah Al-Baqarah (2), ayah 255 &middot; used in What is real intercession?</div>
+</article><article class="quran" id="quran_045">
+  <header>
+    <span class="file">quran_045</span>
+    <span class="ref">Surah Aal-Imran 3:103</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_045"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا</div>
+  <div class="tr">Hold firmly to the rope of Allaah all together, and do not become divided.</div>
+  <div class="meta">Surah Aal-Imran (3), ayah 103 &middot; used in Who are Ahl as-Sunnah?</div>
+</article><article class="quran" id="quran_046">
+  <header>
+    <span class="file">quran_046</span>
+    <span class="ref">Surah Aal-Imran 3:173</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_046"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ</div>
+  <div class="tr">Allaah is sufficient for us, and He is the best Disposer of affairs.</div>
+  <div class="meta">Surah Aal-Imran (3), ayah 173 &middot; used in Allaah is Al-Wakeel, the Disposer of Affairs</div>
+</article><article class="quran" id="quran_047">
+  <header>
+    <span class="file">quran_047</span>
+    <span class="ref">Surah An-Nisa 4:40</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_047"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَاعِفْهَا</div>
+  <div class="tr">Allaah does not wrong even the weight of an atom, and if there is a good deed He multiplies it.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 40 &middot; used in Allaah is Ash-Shakoor, the Most Appreciative</div>
+</article><article class="quran" id="quran_048">
+  <header>
+    <span class="file">quran_048</span>
+    <span class="ref">Surah An-Nisa 4:145</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_048"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الْمُنَافِقِينَ فِي الدَّرْكِ الْأَسْفَلِ مِنَ النَّارِ</div>
+  <div class="tr">Indeed, the hypocrites will be in the lowest depths of the Fire.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 145 &middot; used in What is Nifaq (Hypocrisy)?</div>
+</article><article class="quran" id="quran_049">
+  <header>
+    <span class="file">quran_049</span>
+    <span class="ref">Surah An-Nisa 4:171</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_049"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يَا أَهْلَ الْكِتَابِ لَا تَغْلُوا فِي دِينِكُمْ</div>
+  <div class="tr">O People of the Book, do not go beyond the limits in your religion.</div>
+  <div class="meta">Surah An-Nisa (4), ayah 171 &middot; used in Not going beyond limits in praise</div>
+</article><article class="quran" id="quran_050">
+  <header>
+    <span class="file">quran_050</span>
+    <span class="ref">Surah Al-Ma&#x27;idah 5:3</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_050"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا</div>
+  <div class="tr">This day I have perfected your religion for you, completed My favour upon you, and chosen Islam as your religion.</div>
+  <div class="meta">Surah Al-Ma&#x27;idah (5), ayah 3 &middot; used in What is Bid&#x27;ah (Innovation)?</div>
+</article><article class="quran" id="quran_051">
+  <header>
+    <span class="file">quran_051</span>
+    <span class="ref">Surah Al-An&#x27;am 6:59</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_051"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَعِندَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ</div>
+  <div class="tr">With Him are the keys of the unseen. None knows them except Him.</div>
+  <div class="meta">Surah Al-An&#x27;am (6), ayah 59 &middot; used in What about magic and fortune tellers?</div>
+</article><article class="quran" id="quran_052">
+  <header>
+    <span class="file">quran_052</span>
+    <span class="ref">Surah Al-An&#x27;am 6:159</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_052"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الَّذِينَ فَرَّقُوا دِينَهُمْ وَكَانُوا شِيَعًا لَّسْتَ مِنْهُمْ فِي شَيْءٍ</div>
+  <div class="tr">Those who divide their religion and become sects, you are not of them in anything.</div>
+  <div class="meta">Surah Al-An&#x27;am (6), ayah 159 &middot; used in Staying with the Jama&#x27;ah</div>
+</article><article class="quran" id="quran_053">
+  <header>
+    <span class="file">quran_053</span>
+    <span class="ref">Surah Al-A&#x27;raf 7:34</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_053"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَإِذَا جَاءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ</div>
+  <div class="tr">When their appointed time comes, they cannot delay it an hour, nor bring it forward.</div>
+  <div class="meta">Surah Al-A&#x27;raf (7), ayah 34 &middot; used in The Angel of Death</div>
+</article><article class="quran" id="quran_054">
+  <header>
+    <span class="file">quran_054</span>
+    <span class="ref">Surah Al-A&#x27;raf 7:54</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_054"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ تَبَارَكَ اللَّهُ رَبُّ الْعَالَمِينَ</div>
+  <div class="tr">Unquestionably, His is the creation and the command. Blessed is Allaah, Lord of all the worlds.</div>
+  <div class="meta">Surah Al-A&#x27;raf (7), ayah 54 &middot; used in Tawheed of Lordship</div>
+</article><article class="quran" id="quran_055">
+  <header>
+    <span class="file">quran_055</span>
+    <span class="ref">Surah Al-A&#x27;raf 7:120-121</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_055"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَأُلْقِيَ السَّحَرَةُ سَاجِدِينَ قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ</div>
+  <div class="tr">The magicians fell down in prostration. They said: we believe in the Lord of all the worlds.</div>
+  <div class="meta">Surah Al-A&#x27;raf (7), ayah 120 to 121 &middot; used in A miracle is not magic</div>
+</article><article class="quran" id="quran_056">
+  <header>
+    <span class="file">quran_056</span>
+    <span class="ref">Surah Al-A&#x27;raf 7:180</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_056"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا</div>
+  <div class="tr">To Allaah belong the most beautiful names, so call upon Him by them.</div>
+  <div class="meta">Surah Al-A&#x27;raf (7), ayah 180 &middot; used in What are the Beautiful Names of Allaah?</div>
+</article><article class="quran" id="quran_057">
+  <header>
+    <span class="file">quran_057</span>
+    <span class="ref">Surah Al-A&#x27;raf 7:187</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_057"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّي</div>
+  <div class="tr">They ask you about the Hour, when will it be? Say: knowledge of it is only with my Lord.</div>
+  <div class="meta">Surah Al-A&#x27;raf (7), ayah 187 &middot; used in The signs of the Hour</div>
+</article><article class="quran" id="quran_058">
+  <header>
+    <span class="file">quran_058</span>
+    <span class="ref">Surah Al-Anfal 8:2</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_058"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا</div>
+  <div class="tr">When His verses are recited to them, it increases them in faith.</div>
+  <div class="meta">Surah Al-Anfal (8), ayah 2 &middot; used in Iman rises and falls</div>
+</article><article class="quran" id="quran_059">
+  <header>
+    <span class="file">quran_059</span>
+    <span class="ref">Surah At-Tawbah 9:71</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_059"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَالْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ</div>
+  <div class="tr">The believing men and believing women are allies of one another.</div>
+  <div class="meta">Surah At-Tawbah (9), ayah 71 &middot; used in Loyalty to believers, kindness to everyone</div>
+</article><article class="quran" id="quran_060">
+  <header>
+    <span class="file">quran_060</span>
+    <span class="ref">Surah At-Tawbah 9:100</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_060"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ</div>
+  <div class="tr">Allaah is pleased with them, and they are pleased with Him.</div>
+  <div class="meta">Surah At-Tawbah (9), ayah 100 &middot; used in Loving the Companions</div>
+</article><article class="quran" id="quran_061">
+  <header>
+    <span class="file">quran_061</span>
+    <span class="ref">Surah Yunus 10:31</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_061"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ فَسَيَقُولُونَ اللَّهُ</div>
+  <div class="tr">Say: who provides for you from the sky and the earth? They will say: Allaah.</div>
+  <div class="meta">Surah Yunus (10), ayah 31 &middot; used in The First Principle: they believed in Allaah</div>
+</article><article class="quran" id="quran_062">
+  <header>
+    <span class="file">quran_062</span>
+    <span class="ref">Surah Hud 11:6</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_062"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا</div>
+  <div class="tr">There is no creature on earth but that its provision is upon Allaah.</div>
+  <div class="meta">Surah Hud (11), ayah 6 &middot; used in Allaah is Ar-Razzaq, the Provider</div>
+</article><article class="quran" id="quran_063">
+  <header>
+    <span class="file">quran_063</span>
+    <span class="ref">Surah Hud 11:90</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_063"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ رَبِّي رَحِيمٌ وَدُودٌ</div>
+  <div class="tr">Indeed, my Lord is Merciful and Most Loving.</div>
+  <div class="meta">Surah Hud (11), ayah 90 &middot; used in Allaah is Al-Wadud, the Most Loving</div>
+</article><article class="quran" id="quran_064">
+  <header>
+    <span class="file">quran_064</span>
+    <span class="ref">Surah Ar-Ra&#x27;d 13:28</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_064"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div>
+  <div class="tr">Truly, in the remembrance of Allaah hearts find rest.</div>
+  <div class="meta">Surah Ar-Ra&#x27;d (13), ayah 28 &middot; used in Dhikr, the armour of a believer</div>
+</article><article class="quran" id="quran_065">
+  <header>
+    <span class="file">quran_065</span>
+    <span class="ref">Surah Ibraheem 14:7</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_065"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ</div>
+  <div class="tr">If you are grateful, I will surely increase you.</div>
+  <div class="meta">Surah Ibraheem (14), ayah 7 &middot; used in How do we thank Allaah?</div>
+</article><article class="quran" id="quran_066">
+  <header>
+    <span class="file">quran_066</span>
+    <span class="ref">Surah Ibraheem 14:22</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_066"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَمَا كَانَ لِيَ عَلَيْكُم مِّن سُلْطَانٍ إِلَّا أَن دَعَوْتُكُمْ فَاسْتَجَبْتُمْ لِي</div>
+  <div class="tr">I had no authority over you except that I called you, and you responded to me.</div>
+  <div class="meta">Surah Ibraheem (14), ayah 22 &middot; used in Shaytan and how we are protected</div>
+</article><article class="quran" id="quran_067">
+  <header>
+    <span class="file">quran_067</span>
+    <span class="ref">Surah An-Nahl 16:43</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_067"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ</div>
+  <div class="tr">Ask the people of knowledge if you do not know.</div>
+  <div class="meta">Surah An-Nahl (16), ayah 43 &middot; used in Honouring the scholars</div>
+</article><article class="quran" id="quran_068">
+  <header>
+    <span class="file">quran_068</span>
+    <span class="ref">Surah Al-Isra 17:1</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_068"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى</div>
+  <div class="tr">Glory to Him who took His servant by night from the Sacred Masjid to the Farthest Masjid.</div>
+  <div class="meta">Surah Al-Isra (17), ayah 1 &middot; used in Isra and Mi&#x27;raj as belief</div>
+</article><article class="quran" id="quran_069">
+  <header>
+    <span class="file">quran_069</span>
+    <span class="ref">Surah Al-Isra 17:79</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_069"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا</div>
+  <div class="tr">It may be that your Lord will raise you to a praised station.</div>
+  <div class="meta">Surah Al-Isra (17), ayah 79 &middot; used in The intercession of the Prophet ﷺ</div>
+</article><article class="quran" id="quran_070">
+  <header>
+    <span class="file">quran_070</span>
+    <span class="ref">Surah Al-Kahf 18:110</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_070"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا</div>
+  <div class="tr">So whoever hopes to meet his Lord, let him do righteous work and associate no one in the worship of his Lord.</div>
+  <div class="meta">Surah Al-Kahf (18), ayah 110 &middot; used in What is Riyaa (Showing Off)?</div>
+</article><article class="quran" id="quran_071">
+  <header>
+    <span class="file">quran_071</span>
+    <span class="ref">Surah Maryam 19:71-72</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_071"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِن مِّنكُمْ إِلَّا وَارِدُهَا كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا ثُمَّ نُنَجِّي الَّذِينَ اتَّقَوا</div>
+  <div class="tr">There is none of you except that he will pass over it. That is upon your Lord a decree decreed. Then We will save those who feared Allaah.</div>
+  <div class="meta">Surah Maryam (19), ayah 71 to 72 &middot; used in The Sirat, the bridge</div>
+</article><article class="quran" id="quran_072">
+  <header>
+    <span class="file">quran_072</span>
+    <span class="ref">Surah Maryam 19:96</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_072"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ سَيَجْعَلُ لَهُمُ الرَّحْمَٰنُ وُدًّا</div>
+  <div class="tr">Those who believe and do righteous deeds, the Most Merciful will appoint for them love.</div>
+  <div class="meta">Surah Maryam (19), ayah 96 &middot; used in Allaah is Al-Wadud, the Most Loving</div>
+</article><article class="quran" id="quran_073">
+  <header>
+    <span class="file">quran_073</span>
+    <span class="ref">Surah Ta-Ha 20:46</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_073"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قَالَ لَا تَخَافَا إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ</div>
+  <div class="tr">He said: Do not fear, I am with you both, I hear and I see.</div>
+  <div class="meta">Surah Ta-Ha (20), ayah 46 &middot; used in Allaah is As-Samee&#x27; and Al-Baseer</div>
+</article><article class="quran" id="quran_074">
+  <header>
+    <span class="file">quran_074</span>
+    <span class="ref">Surah Ta-Ha 20:69</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_074"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَلَا يُفْلِحُ السَّاحِرُ حَيْثُ أَتَىٰ</div>
+  <div class="tr">The magician does not succeed, wherever he goes.</div>
+  <div class="meta">Surah Ta-Ha (20), ayah 69 &middot; used in A miracle is not magic</div>
+</article><article class="quran" id="quran_075">
+  <header>
+    <span class="file">quran_075</span>
+    <span class="ref">Surah Al-Anbiya 21:47</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_075"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَنَضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا</div>
+  <div class="tr">We will set up the scales of justice for the Day of Resurrection, so no soul will be treated unjustly at all.</div>
+  <div class="meta">Surah Al-Anbiya (21), ayah 47 &middot; used in The Mizan, the scale</div>
+</article><article class="quran" id="quran_076">
+  <header>
+    <span class="file">quran_076</span>
+    <span class="ref">Surah Al-Anbiya 21:90</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_076"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّهُمْ كَانُوا يُسَارِعُونَ فِي الْخَيْرَاتِ وَيَدْعُونَنَا رَغَبًا وَرَهَبًا</div>
+  <div class="tr">Indeed, they used to hasten to good deeds and call upon Us with longing and awe.</div>
+  <div class="meta">Surah Al-Anbiya (21), ayah 90 &middot; used in How do we love, fear, and hope in Allaah?</div>
+</article><article class="quran" id="quran_077">
+  <header>
+    <span class="file">quran_077</span>
+    <span class="ref">Surah An-Nur 24:11</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_077"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ لَا تَحْسَبُوهُ شَرًّا لَّكُم</div>
+  <div class="tr">Those who brought forth the lie are a group among you. Do not think it bad for you.</div>
+  <div class="meta">Surah An-Nur (24), ayah 11 &middot; used in The Mothers of the Believers</div>
+</article><article class="quran" id="quran_078">
+  <header>
+    <span class="file">quran_078</span>
+    <span class="ref">Surah Al-Furqan 25:58</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_078"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَتَوَكَّلْ عَلَى الْحَيِّ الَّذِي لَا يَمُوتُ</div>
+  <div class="tr">Rely upon the Ever Living who does not die.</div>
+  <div class="meta">Surah Al-Furqan (25), ayah 58 &middot; used in Allaah is Al-Hayy and Al-Qayyum</div>
+</article><article class="quran" id="quran_079">
+  <header>
+    <span class="file">quran_079</span>
+    <span class="ref">Surah Al-Ankabut 29:65</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_079"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَإِذَا رَكِبُوا فِي الْفُلْكِ دَعَوُا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ</div>
+  <div class="tr">When they board a ship, they call upon Allaah, making their religion sincerely for Him.</div>
+  <div class="meta">Surah Al-Ankabut (29), ayah 65 &middot; used in The First Principle: they believed in Allaah</div>
+</article><article class="quran" id="quran_080">
+  <header>
+    <span class="file">quran_080</span>
+    <span class="ref">Surah Ar-Rum 30:30</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_080"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا لَا تَبْدِيلَ لِخَلْقِ اللَّهِ</div>
+  <div class="tr">The natural way of Allaah upon which He created people. There is no changing the creation of Allaah.</div>
+  <div class="meta">Surah Ar-Rum (30), ayah 30 &middot; used in What is the Fitrah?</div>
+</article><article class="quran" id="quran_081">
+  <header>
+    <span class="file">quran_081</span>
+    <span class="ref">Surah As-Sajdah 32:11</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_081"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ يَتَوَفَّاكُم مَّلَكُ الْمَوْتِ الَّذِي وُكِّلَ بِكُمْ</div>
+  <div class="tr">Say: the Angel of Death, who has been entrusted with you, will take you.</div>
+  <div class="meta">Surah As-Sajdah (32), ayah 11 &middot; used in The Angel of Death</div>
+</article><article class="quran" id="quran_082">
+  <header>
+    <span class="file">quran_082</span>
+    <span class="ref">Surah As-Sajdah 32:16</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_082"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا</div>
+  <div class="tr">Their sides part from their beds, calling upon their Lord in fear and hope.</div>
+  <div class="meta">Surah As-Sajdah (32), ayah 16 &middot; used in How do we love, fear, and hope in Allaah?</div>
+</article><article class="quran" id="quran_083">
+  <header>
+    <span class="file">quran_083</span>
+    <span class="ref">Surah Al-Ahzab 33:3</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_083"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَتَوَكَّلْ عَلَى اللَّهِ وَكَفَىٰ بِاللَّهِ وَكِيلًا</div>
+  <div class="tr">Rely upon Allaah, and sufficient is Allaah as Disposer of affairs.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 3 &middot; used in Allaah is Al-Wakeel, the Disposer of Affairs</div>
+</article><article class="quran" id="quran_084">
+  <header>
+    <span class="file">quran_084</span>
+    <span class="ref">Surah Al-Ahzab 33:6</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_084"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">النَّبِيُّ أَوْلَىٰ بِالْمُؤْمِنِينَ مِنْ أَنفُسِهِمْ وَأَزْوَاجُهُ أُمَّهَاتُهُمْ</div>
+  <div class="tr">The Prophet is closer to the believers than their own selves, and his wives are their mothers.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 6 &middot; used in The Mothers of the Believers</div>
+</article><article class="quran" id="quran_085">
+  <header>
+    <span class="file">quran_085</span>
+    <span class="ref">Surah Al-Ahzab 33:7</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_085"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِذْ أَخَذْنَا مِنَ النَّبِيِّينَ مِيثَاقَهُمْ وَمِنكَ وَمِن نُّوحٍ وَإِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَى ابْنِ مَرْيَمَ</div>
+  <div class="tr">We took from the prophets their covenant, and from you, and from Nuh, Ibraheem, Musa, and Isa the son of Maryam.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 7 &middot; used in The five of firm resolve</div>
+</article><article class="quran" id="quran_086">
+  <header>
+    <span class="file">quran_086</span>
+    <span class="ref">Surah Al-Ahzab 33:21</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_086"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ</div>
+  <div class="tr">Indeed, in the Messenger of Allaah you have a beautiful example to follow.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 21 &middot; used in Why do we follow the Qur&#x27;an and the Sunnah?</div>
+</article><article class="quran" id="quran_087">
+  <header>
+    <span class="file">quran_087</span>
+    <span class="ref">Surah Al-Ahzab 33:56</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_087"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا</div>
+  <div class="tr">Allaah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.</div>
+  <div class="meta">Surah Al-Ahzab (33), ayah 56 &middot; used in The family of the Prophet ﷺ</div>
+</article><article class="quran" id="quran_088">
+  <header>
+    <span class="file">quran_088</span>
+    <span class="ref">Surah Fatir 35:30</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_088"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّهُ غَفُورٌ شَكُورٌ</div>
+  <div class="tr">Indeed, He is Most Forgiving, Most Appreciative.</div>
+  <div class="meta">Surah Fatir (35), ayah 30 &middot; used in Allaah is Ash-Shakoor, the Most Appreciative</div>
+</article><article class="quran" id="quran_089">
+  <header>
+    <span class="file">quran_089</span>
+    <span class="ref">Surah Az-Zumar 39:38</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_089"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُلْ أَفَرَأَيْتُم مَّا تَدْعُونَ مِن دُونِ اللَّهِ إِنْ أَرَادَنِيَ اللَّهُ بِضُرٍّ هَلْ هُنَّ كَاشِفَاتُ ضُرِّهِ</div>
+  <div class="tr">Say: Have you considered what you call upon besides Allaah? If Allaah intended me some harm, could they remove His harm?</div>
+  <div class="meta">Surah Az-Zumar (39), ayah 38 &middot; used in Why do we not wear amulets for protection?</div>
+</article><article class="quran" id="quran_090">
+  <header>
+    <span class="file">quran_090</span>
+    <span class="ref">Surah Az-Zumar 39:44</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_090"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">قُل لِّلَّهِ الشَّفَاعَةُ جَمِيعًا</div>
+  <div class="tr">Say: intercession belongs entirely to Allaah.</div>
+  <div class="meta">Surah Az-Zumar (39), ayah 44 &middot; used in What is real intercession?</div>
+</article><article class="quran" id="quran_091">
+  <header>
+    <span class="file">quran_091</span>
+    <span class="ref">Surah Ghafir 40:16</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_091"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لِّمَنِ الْمُلْكُ الْيَوْمَ لِلَّهِ الْوَاحِدِ الْقَهَّارِ</div>
+  <div class="tr">To whom belongs the kingdom today? To Allaah, the One, the Irresistible.</div>
+  <div class="meta">Surah Ghafir (40), ayah 16 &middot; used in Allaah is Al-Malik, the King</div>
+</article><article class="quran" id="quran_092">
+  <header>
+    <span class="file">quran_092</span>
+    <span class="ref">Surah Ghafir 40:62</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_092"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">ذَٰلِكُمُ اللَّهُ رَبُّكُمْ خَالِقُ كُلِّ شَيْءٍ لَّا إِلَٰهَ إِلَّا هُوَ</div>
+  <div class="tr">That is Allaah, your Lord, the Creator of all things. There is no god except Him.</div>
+  <div class="meta">Surah Ghafir (40), ayah 62 &middot; used in Allaah is Al-Khaaliq, the Creator</div>
+</article><article class="quran" id="quran_093">
+  <header>
+    <span class="file">quran_093</span>
+    <span class="ref">Surah Ghafir 40:78</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_093"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَلَقَدْ أَرْسَلْنَا رُسُلًا مِّن قَبْلِكَ مِنْهُم مَّن قَصَصْنَا عَلَيْكَ وَمِنْهُم مَّن لَّمْ نَقْصُصْ عَلَيْكَ</div>
+  <div class="tr">We sent messengers before you. Among them are those We told you about, and among them are those We did not.</div>
+  <div class="meta">Surah Ghafir (40), ayah 78 &middot; used in Believing in every prophet</div>
+</article><article class="quran" id="quran_094">
+  <header>
+    <span class="file">quran_094</span>
+    <span class="ref">Surah Fussilat 41:36</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_094"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِمَّا يَنزَغَنَّكَ مِنَ الشَّيْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللَّهِ</div>
+  <div class="tr">If a whisper from Shaytan comes to you, seek refuge in Allaah.</div>
+  <div class="meta">Surah Fussilat (41), ayah 36 &middot; used in Shaytan and how we are protected</div>
+</article><article class="quran" id="quran_095">
+  <header>
+    <span class="file">quran_095</span>
+    <span class="ref">Surah Ash-Shura 42:11</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_095"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ</div>
+  <div class="tr">There is nothing like Him, and He is the All Hearing, the All Seeing.</div>
+  <div class="meta">Surah Ash-Shura (42), ayah 11 &middot; used in Allaah is As-Samee&#x27; and Al-Baseer</div>
+</article><article class="quran" id="quran_096">
+  <header>
+    <span class="file">quran_096</span>
+    <span class="ref">Surah Ash-Shura 42:19</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_096"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">اللَّهُ لَطِيفٌ بِعِبَادِهِ يَرْزُقُ مَن يَشَاءُ</div>
+  <div class="tr">Allaah is Most Kind to His servants. He provides for whom He wills.</div>
+  <div class="meta">Surah Ash-Shura (42), ayah 19 &middot; used in Allaah is Al-Lateef, the Most Subtle</div>
+</article><article class="quran" id="quran_097">
+  <header>
+    <span class="file">quran_097</span>
+    <span class="ref">Surah Al-Ahqaf 46:35</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_097"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَاصْبِرْ كَمَا صَبَرَ أُولُو الْعَزْمِ مِنَ الرُّسُلِ</div>
+  <div class="tr">So be patient as those of firm resolve among the messengers were patient.</div>
+  <div class="meta">Surah Al-Ahqaf (46), ayah 35 &middot; used in The five of firm resolve</div>
+</article><article class="quran" id="quran_098">
+  <header>
+    <span class="file">quran_098</span>
+    <span class="ref">Surah Al-Fath 48:4</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_098"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ</div>
+  <div class="tr">So that they would increase in faith along with their faith.</div>
+  <div class="meta">Surah Al-Fath (48), ayah 4 &middot; used in Iman rises and falls</div>
+</article><article class="quran" id="quran_099">
+  <header>
+    <span class="file">quran_099</span>
+    <span class="ref">Surah Al-Hujurat 49:10</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_099"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ</div>
+  <div class="tr">The believers are but brothers, so make peace between your brothers.</div>
+  <div class="meta">Surah Al-Hujurat (49), ayah 10 &middot; used in We do not call a Muslim a disbeliever</div>
+</article><article class="quran" id="quran_100">
+  <header>
+    <span class="file">quran_100</span>
+    <span class="ref">Surah Adh-Dhariyat 51:58</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_100"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ</div>
+  <div class="tr">Indeed, Allaah is the Provider, the Owner of power, the Firm.</div>
+  <div class="meta">Surah Adh-Dhariyat (51), ayah 58 &middot; used in Allaah is Ar-Razzaq, the Provider</div>
+</article><article class="quran" id="quran_101">
+  <header>
+    <span class="file">quran_101</span>
+    <span class="ref">Surah Ar-Rahman 55:15</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_101"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَخَلَقَ الْجَانَّ مِن مَّارِجٍ مِّن نَّارٍ</div>
+  <div class="tr">And He created the Jinn from a smokeless flame of fire.</div>
+  <div class="meta">Surah Ar-Rahman (55), ayah 15 &middot; used in Who are the Jinn?</div>
+</article><article class="quran" id="quran_102">
+  <header>
+    <span class="file">quran_102</span>
+    <span class="ref">Surah Al-Hadid 57:22</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_102"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَا أَصَابَ مِن مُّصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنفُسِكُمْ إِلَّا فِي كِتَابٍ مِّن قَبْلِ أَن نَّبْرَأَهَا</div>
+  <div class="tr">No disaster strikes the earth or yourselves except that it is in a book before We bring it into being.</div>
+  <div class="meta">Surah Al-Hadid (57), ayah 22 &middot; used in The Pen and the Preserved Tablet</div>
+</article><article class="quran" id="quran_103">
+  <header>
+    <span class="file">quran_103</span>
+    <span class="ref">Surah Al-Hashr 59:23</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_103"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ</div>
+  <div class="tr">He is Allaah, there is no god except Him, the King, the Most Pure, the Source of Peace.</div>
+  <div class="meta">Surah Al-Hashr (59), ayah 23 &middot; used in Allaah is Al-Quddus and As-Salam</div>
+</article><article class="quran" id="quran_104">
+  <header>
+    <span class="file">quran_104</span>
+    <span class="ref">Surah Al-Hashr 59:24</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_104"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْأَسْمَاءُ الْحُسْنَىٰ</div>
+  <div class="tr">He is Allaah, the Creator, the Originator, the Fashioner. To Him belong the most beautiful names.</div>
+  <div class="meta">Surah Al-Hashr (59), ayah 24 &middot; used in Allaah is Al-Khaaliq, the Creator</div>
+</article><article class="quran" id="quran_105">
+  <header>
+    <span class="file">quran_105</span>
+    <span class="ref">Surah Al-Mumtahanah 60:8</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_105"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ</div>
+  <div class="tr">Allaah does not forbid you from being good and just to those who did not fight you over religion.</div>
+  <div class="meta">Surah Al-Mumtahanah (60), ayah 8 &middot; used in Loyalty to believers, kindness to everyone</div>
+</article><article class="quran" id="quran_106">
+  <header>
+    <span class="file">quran_106</span>
+    <span class="ref">Surah Al-Mulk 67:13</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_106"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَأَسِرُّوا قَوْلَكُمْ أَوِ اجْهَرُوا بِهِ إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ</div>
+  <div class="tr">Whether you keep your speech secret or say it aloud, He knows what is within the hearts.</div>
+  <div class="meta">Surah Al-Mulk (67), ayah 13 &middot; used in Allaah is Al-&#x27;Aleem, the All Knowing</div>
+</article><article class="quran" id="quran_107">
+  <header>
+    <span class="file">quran_107</span>
+    <span class="ref">Surah Al-Mulk 67:14</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_107"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ</div>
+  <div class="tr">Does He who created not know? And He is the Most Subtle, the All Aware.</div>
+  <div class="meta">Surah Al-Mulk (67), ayah 14 &middot; used in Allaah is Al-Lateef, the Most Subtle</div>
+</article><article class="quran" id="quran_108">
+  <header>
+    <span class="file">quran_108</span>
+    <span class="ref">Surah Al-Qiyamah 75:22-23</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_108"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ إِلَىٰ رَبِّهَا نَاظِرَةٌ</div>
+  <div class="tr">Some faces that Day will be shining, looking at their Lord.</div>
+  <div class="meta">Surah Al-Qiyamah (75), ayah 22 to 23 &middot; used in Will we see Allaah in Jannah?</div>
+</article><article class="quran" id="quran_109">
+  <header>
+    <span class="file">quran_109</span>
+    <span class="ref">Surah Ash-Sharh 94:6</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_109"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+  <div class="tr">Indeed, with hardship comes ease.</div>
+  <div class="meta">Surah Ash-Sharh (94), ayah 6 &middot; used in Patience with what Allaah decrees</div>
+</article><article class="quran" id="quran_110">
+  <header>
+    <span class="file">quran_110</span>
+    <span class="ref">Surah At-Tin 95:8</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_110"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ</div>
+  <div class="tr">Is Allaah not the most just of judges?</div>
+  <div class="meta">Surah At-Tin (95), ayah 8 &middot; used in Allaah is Al-Hakeem, the All Wise</div>
+</article><article class="quran" id="quran_111">
+  <header>
+    <span class="file">quran_111</span>
+    <span class="ref">Surah Al-Bayyinah 98:8</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_111"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ</div>
+  <div class="tr">Allaah is pleased with them, and they are pleased with Him.</div>
+  <div class="meta">Surah Al-Bayyinah (98), ayah 8 &middot; used in Being pleased with Allaah</div>
+</article><article class="quran" id="quran_112">
+  <header>
+    <span class="file">quran_112</span>
+    <span class="ref">Surah Al-Kawthar 108:1</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="quran_112"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ</div>
+  <div class="tr">Indeed, We have granted you Al-Kawthar.</div>
+  <div class="meta">Surah Al-Kawthar (108), ayah 1 &middot; used in The Hawd, the Prophet&#x27;s pool</div>
+</article>
+
+<h2 class="sec">Hadith, 52 recordings</h2>
+<p class="secnote">Read the Arabic exactly as shown. Each one was taken from its
+page on sunnah.com.</p>
+<article class="hadith" id="hadith_01">
+  <header>
+    <span class="file">hadith_01</span>
+    <span class="ref">Sahih Muslim 8</span>
+    <label class="done"><input type="checkbox" data-file="hadith_01"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الْإِسْلَامُ أَنْ تَشْهَدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَتُقِيمَ الصَّلَاةَ وَتُؤْتِيَ الزَّكَاةَ وَتَصُومَ رَمَضَانَ وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلًا</div>
+  <div class="tr">Islam is to testify that there is no god worthy of worship except Allaah and that Muhammad is the Messenger of Allaah, to establish the prayer, to give zakah, to fast Ramadan, and to perform Hajj to the House if you are able to find a way.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Umar ibn Al-Khattab &middot; sahih &middot; used in What is Islam?</div>
+</article><article class="hadith" id="hadith_02">
+  <header>
+    <span class="file">hadith_02</span>
+    <span class="ref">Sahih Muslim 8</span>
+    <label class="done"><input type="checkbox" data-file="hadith_02"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ</div>
+  <div class="tr">Iman is to believe in Allaah, His Angels, His Books, His Messengers, the Last Day, and to believe in Qadr (divine decree), both the good of it and the bad of it.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Umar ibn Al-Khattab &middot; sahih &middot; used in What is Iman?</div>
+</article><article class="hadith" id="hadith_03">
+  <header>
+    <span class="file">hadith_03</span>
+    <span class="ref">Sahih Al-Bukhari 8, Sahih Muslim 16</span>
+    <label class="done"><input type="checkbox" data-file="hadith_03"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَصَوْمِ رَمَضَانَ وَحَجِّ الْبَيْتِ</div>
+  <div class="tr">Islam is built upon five: testifying that there is no god worthy of worship except Allaah and that Muhammad is the Messenger of Allaah, establishing the prayer, giving Zakah, fasting Ramadan, and performing Hajj to the House.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abdullah ibn Umar &middot; sahih &middot; used in What Are the Five Pillars of Islam?</div>
+</article><article class="hadith" id="hadith_04">
+  <header>
+    <span class="file">hadith_04</span>
+    <span class="ref">Sahih Muslim 8</span>
+    <label class="done"><input type="checkbox" data-file="hadith_04"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ</div>
+  <div class="tr">That you believe in Allaah, His Angels, His Books, His Messengers, the Last Day, and that you believe in Qadr, both its good and its bad.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Umar ibn Al-Khattab &middot; sahih &middot; used in What Are the Six Pillars of Iman?</div>
+</article><article class="hadith" id="hadith_05">
+  <header>
+    <span class="file">hadith_05</span>
+    <span class="ref">Sahih Al-Bukhari 7280</span>
+    <label class="done"><input type="checkbox" data-file="hadith_05"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلَّا مَنْ أَبَى قَالُوا يَا رَسُولَ اللَّهِ وَمَنْ يَأْبَى قَالَ مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ وَمَنْ عَصَانِي فَقَدْ أَبَى</div>
+  <div class="tr">All of my Ummah will enter Paradise except those who refuse. They said: O Messenger of Allaah, who would refuse? He said: Whoever obeys me enters Paradise, and whoever disobeys me has refused.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; sahih &middot; used in Why Should We Follow the Sunnah?</div>
+</article><article class="hadith" id="hadith_06">
+  <header>
+    <span class="file">hadith_06</span>
+    <span class="ref">Sahih Al-Bukhari 1395, Sahih Muslim 19</span>
+    <label class="done"><input type="checkbox" data-file="hadith_06"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">ادْعُهُمْ إِلَى شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ</div>
+  <div class="tr">Call them to testify that there is no god worthy of worship except Allaah and that I am the Messenger of Allaah.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Ibn Abbas &middot; sahih &middot; used in What is the Shahadah?</div>
+</article><article class="hadith" id="hadith_07">
+  <header>
+    <span class="file">hadith_07</span>
+    <span class="ref">Sahih Muslim 537</span>
+    <label class="done"><input type="checkbox" data-file="hadith_07"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَيْنَ اللَّهُ قَالَتْ فِي السَّمَاءِ قَالَ مَنْ أَنَا قَالَتْ أَنْتَ رَسُولُ اللَّهِ قَالَ أَعْتِقْهَا فَإِنَّهَا مُؤْمِنَةٌ</div>
+  <div class="tr">He asked: Where is Allaah? She said: Above the heavens. He said: Who am I? She said: You are the Messenger of Allaah. He said: Free her, for she is a believer.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Mu&#x27;awiyah ibn Al-Hakam As-Sulami &middot; sahih &middot; used in Where is Allaah?</div>
+</article><article class="hadith" id="hadith_08">
+  <header>
+    <span class="file">hadith_08</span>
+    <span class="ref">Sahih Muslim 2996</span>
+    <label class="done"><input type="checkbox" data-file="hadith_08"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">خُلِقَتِ الْمَلَائِكَةُ مِنْ نُورٍ</div>
+  <div class="tr">The angels were created from light.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Aisha &middot; sahih &middot; used in Who are the Angels?</div>
+</article><article class="hadith" id="hadith_09">
+  <header>
+    <span class="file">hadith_09</span>
+    <span class="ref">Sahih Muslim 2653</span>
+    <label class="done"><input type="checkbox" data-file="hadith_09"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">كَتَبَ اللَّهُ مَقَادِيرَ الْخَلَائِقِ قَبْلَ أَنْ يَخْلُقَ السَّمَاوَاتِ وَالْأَرْضَ بِخَمْسِينَ أَلْفَ سَنَةٍ</div>
+  <div class="tr">Allaah wrote the destinies of all creation fifty thousand years before He created the heavens and the earth.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Abdullah ibn Amr &middot; sahih &middot; used in What is Qadr (Divine Decree)?</div>
+</article><article class="hadith" id="hadith_10">
+  <header>
+    <span class="file">hadith_10</span>
+    <span class="ref">Sahih Muslim 8</span>
+    <label class="done"><input type="checkbox" data-file="hadith_10"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</div>
+  <div class="tr">That you worship Allaah as if you see Him, and even though you do not see Him, He sees you.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Umar ibn Al-Khattab &middot; sahih &middot; used in What is Ihsan?</div>
+</article><article class="hadith" id="hadith_11">
+  <header>
+    <span class="file">hadith_11</span>
+    <span class="ref">Abu Dawud 4753</span>
+    <label class="done"><input type="checkbox" data-file="hadith_11"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">يُقَالُ لَهُ مَنْ رَبُّكَ فَيَقُولُ رَبِّيَ اللَّهُ مَا دِينُكَ فَيَقُولُ دِينِيَ الْإِسْلَامُ مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ فَيَقُولُ هُوَ رَسُولُ اللَّهِ</div>
+  <div class="tr">He will be asked: Who is your Lord? He will say: My Lord is Allaah. What is your religion? He will say: My religion is Islam. Who is this man who was sent among you? He will say: He is the Messenger of Allaah.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Al-Baraa&#x27; ibn Aazib &middot; sahih &middot; used in What are the questions in the grave?</div>
+</article><article class="hadith" id="hadith_12">
+  <header>
+    <span class="file">hadith_12</span>
+    <span class="ref">Sahih Al-Bukhari 3244, Sahih Muslim 2824</span>
+    <label class="done"><input type="checkbox" data-file="hadith_12"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَعْدَدْتُ لِعِبَادِيَ الصَّالِحِينَ مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ</div>
+  <div class="tr">I have prepared for My righteous servants what no eye has seen, no ear has heard, and no human heart has imagined.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; sahih &middot; used in What is Jannah (Paradise)?</div>
+</article><article class="hadith" id="hadith_13">
+  <header>
+    <span class="file">hadith_13</span>
+    <span class="ref">Jami&#x27; At-Tirmidhi 3370</span>
+    <label class="done"><input type="checkbox" data-file="hadith_13"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">الدُّعَاءُ هُوَ الْعِبَادَةُ</div>
+  <div class="tr">Dua is worship.</div>
+  <div class="meta">Jami&#x27; At-Tirmidhi &middot; Narrated by An-Nu&#x27;man ibn Basheer &middot; sahih &middot; used in What is Dua (Supplication)?</div>
+</article><article class="hadith" id="hadith_14">
+  <header>
+    <span class="file">hadith_14</span>
+    <span class="ref">Jami&#x27; At-Tirmidhi 2517</span>
+    <label class="done"><input type="checkbox" data-file="hadith_14"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">اعْقِلْهَا وَتَوَكَّلْ</div>
+  <div class="tr">Tie it (your camel) and then rely upon Allaah.</div>
+  <div class="meta">Jami&#x27; At-Tirmidhi &middot; Narrated by Anas ibn Malik &middot; hasan &middot; used in What is Tawakkul (Reliance on Allaah)?</div>
+</article><article class="hadith" id="hadith_15">
+  <header>
+    <span class="file">hadith_15</span>
+    <span class="ref">Sahih Muslim 82</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_15"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ بَيْنَ الرَّجُلِ وَبَيْنَ الشِّرْكِ وَالْكُفْرِ تَرْكَ الصَّلاَةِ</div>
+  <div class="tr">Between a man and disbelief and idolatry is the abandoning of the prayer.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Jabir ibn Abdullaah &middot; Sahih &middot; used in What is Kufr (Disbelief)?</div>
+</article><article class="hadith" id="hadith_16">
+  <header>
+    <span class="file">hadith_16</span>
+    <span class="ref">Sahih Al-Bukhari 33</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_16"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">آيَةُ الْمُنَافِقِ ثَلاَثٌ إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ</div>
+  <div class="tr">The signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, and when he is trusted he betrays the trust.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in What is Nifaq (Hypocrisy)?</div>
+</article><article class="hadith" id="hadith_17">
+  <header>
+    <span class="file">hadith_17</span>
+    <span class="ref">Sahih Muslim 1718</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_17"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ</div>
+  <div class="tr">Whoever does an act that is not in accordance with this matter of ours will have it rejected.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Aishah &middot; Sahih &middot; used in What is Bid&#x27;ah (Innovation)?</div>
+</article><article class="hadith" id="hadith_18">
+  <header>
+    <span class="file">hadith_18</span>
+    <span class="ref">Sunan Abu Dawud 3883</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_18"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ الرُّقَى وَالتَّمَائِمَ وَالتِّوَلَةَ شِرْكٌ</div>
+  <div class="tr">Spells, amulets and love charms are shirk.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Abdullaah ibn Masud &middot; Sahih &middot; used in Why do we not wear amulets for protection?</div>
+</article><article class="hadith" id="hadith_19">
+  <header>
+    <span class="file">hadith_19</span>
+    <span class="ref">Sahih Muslim 2230</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_19"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ أَتَى عَرَّافًا فَسَأَلَهُ عَنْ شَىْءٍ لَمْ تُقْبَلْ لَهُ صَلاَةٌ أَرْبَعِينَ لَيْلَةً</div>
+  <div class="tr">Whoever goes to a fortune teller and asks him about something, his prayer will not be accepted for forty nights.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Some of the wives of the Prophet &middot; Sahih &middot; used in What about magic and fortune tellers?</div>
+</article><article class="hadith" id="hadith_20">
+  <header>
+    <span class="file">hadith_20</span>
+    <span class="ref">Sunan At-Tirmidhi 1535</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_20"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ حَلَفَ بِغَيْرِ اللَّهِ فَقَدْ كَفَرَ أَوْ أَشْرَكَ</div>
+  <div class="tr">Whoever swears by other than Allaah has committed disbelief or shirk.</div>
+  <div class="meta">Sunan At-Tirmidhi &middot; Narrated by Ibn Umar &middot; Sahih &middot; used in Why do we swear only by Allaah?</div>
+</article><article class="hadith" id="hadith_21">
+  <header>
+    <span class="file">hadith_21</span>
+    <span class="ref">Sahih Al-Bukhari 6646</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_21"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ، أَوْ لِيَصْمُتْ</div>
+  <div class="tr">Whoever among you swears an oath, let him swear by Allaah or remain silent.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Ibn Umar &middot; Sahih &middot; used in Why do we swear only by Allaah?</div>
+</article><article class="hadith" id="hadith_22">
+  <header>
+    <span class="file">hadith_22</span>
+    <span class="ref">Musnad Ahmad 23630</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_22"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ الشِّرْكُ الْأَصْغَرُ: الرِّيَاءُ</div>
+  <div class="tr">The thing I fear most for you is the lesser shirk, which is showing off.</div>
+  <div class="meta">Musnad Ahmad &middot; Narrated by Mahmud ibn Labid &middot; Hasan &middot; used in What is Riyaa (Showing Off)?</div>
+</article><article class="hadith" id="hadith_23">
+  <header>
+    <span class="file">hadith_23</span>
+    <span class="ref">Sunan At-Tirmidhi 2516</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_23"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ</div>
+  <div class="tr">When you ask, ask Allaah, and when you seek help, seek help from Allaah.</div>
+  <div class="meta">Sunan At-Tirmidhi &middot; Narrated by Ibn Abbas &middot; Hasan Sahih &middot; used in Who do we ask for help?</div>
+</article><article class="hadith" id="hadith_24">
+  <header>
+    <span class="file">hadith_24</span>
+    <span class="ref">Sunan Abu Dawud 4681</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_24"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ أَحَبَّ لِلَّهِ وَأَبْغَضَ لِلَّهِ وَأَعْطَى لِلَّهِ وَمَنَعَ لِلَّهِ فَقَدِ اسْتَكْمَلَ الإِيمَانَ</div>
+  <div class="tr">Whoever loves for Allaah, hates for Allaah, gives for Allaah, and withholds for Allaah has completed his faith.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Abu Umamah &middot; Hasan &middot; used in What does it mean to love for the sake of Allaah?</div>
+</article><article class="hadith" id="hadith_25">
+  <header>
+    <span class="file">hadith_25</span>
+    <span class="ref">Sahih Al-Bukhari 13</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_25"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ</div>
+  <div class="tr">None of you truly believes until he loves for his brother what he loves for himself.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Anas ibn Malik &middot; Sahih &middot; used in What does it mean to love for the sake of Allaah?</div>
+</article><article class="hadith" id="hadith_26">
+  <header>
+    <span class="file">hadith_26</span>
+    <span class="ref">Sahih Al-Bukhari 2736</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_26"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً إِلاَّ وَاحِدًا مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ</div>
+  <div class="tr">Allaah has ninety nine names, one hundred less one. Whoever learns them will enter Jannah.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in What are the Beautiful Names of Allaah?</div>
+</article><article class="hadith" id="hadith_27">
+  <header>
+    <span class="file">hadith_27</span>
+    <span class="ref">Sahih Al-Bukhari 6469</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_27"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ اللَّهَ خَلَقَ الرَّحْمَةَ يَوْمَ خَلَقَهَا مِائَةَ رَحْمَةٍ، فَأَمْسَكَ عِنْدَهُ تِسْعًا وَتِسْعِينَ رَحْمَةً، وَأَرْسَلَ فِي خَلْقِهِ كُلِّهِمْ رَحْمَةً وَاحِدَةً</div>
+  <div class="tr">Allaah has one hundred parts of mercy. He sent down one part between the creation, and kept ninety nine parts with Him.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in Allaah is Ar-Rahmaan and Ar-Raheem</div>
+</article><article class="hadith" id="hadith_28">
+  <header>
+    <span class="file">hadith_28</span>
+    <span class="ref">Sahih Muslim 26</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_28"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ</div>
+  <div class="tr">Whoever dies knowing that there is no god except Allaah will enter Jannah.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Uthman ibn Affan &middot; Sahih &middot; used in What does Laa ilaaha illa Allaah really mean?</div>
+</article><article class="hadith" id="hadith_29">
+  <header>
+    <span class="file">hadith_29</span>
+    <span class="ref">Sahih Al-Bukhari 554</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_29"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ</div>
+  <div class="tr">You will see your Lord as you see this moon, and you will have no difficulty in seeing Him.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Jarir ibn Abdullaah &middot; Sahih &middot; used in Will we see Allaah in Jannah?</div>
+</article><article class="hadith" id="hadith_30">
+  <header>
+    <span class="file">hadith_30</span>
+    <span class="ref">Sahih Al-Bukhari 1385</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_30"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ</div>
+  <div class="tr">Every child is born upon the Fitrah.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in What is the Fitrah?</div>
+</article><article class="hadith" id="hadith_31">
+  <header>
+    <span class="file">hadith_31</span>
+    <span class="ref">Sunan Abu Dawud 4980</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_31"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لاَ تَقُولُوا مَا شَاءَ اللَّهُ وَشَاءَ فُلاَنٌ وَلَكِنْ قُولُوا مَا شَاءَ اللَّهُ ثُمَّ شَاءَ فُلاَنٌ</div>
+  <div class="tr">Do not say whatever Allaah wills and so and so wills. Say whatever Allaah wills, then so and so willed.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Hudhayfah &middot; Sahih &middot; used in What is minor Shirk?</div>
+</article><article class="hadith" id="hadith_32">
+  <header>
+    <span class="file">hadith_32</span>
+    <span class="ref">Sahih Al-Bukhari 2272</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_32"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">انْطَلَقَ ثَلاَثَةُ رَهْطٍ مِمَّنْ كَانَ قَبْلَكُمْ حَتَّى أَوَوُا الْمَبِيتَ إِلَى غَارٍ فَدَخَلُوهُ، فَانْحَدَرَتْ صَخْرَةٌ مِنَ الْجَبَلِ فَسَدَّتْ عَلَيْهِمُ الْغَارَ فَقَالُوا إِنَّهُ لاَ يُنْجِيكُمْ مِنْ هَذِهِ الصَّخْرَةِ إِلاَّ أَنْ تَدْعُوا اللَّهَ بِصَالِحِ أَعْمَالِكُمْ</div>
+  <div class="tr">Three men were trapped in a cave by a rock, and each asked Allaah by a deed he had done sincerely, until the rock moved away.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Ibn Umar &middot; Sahih &middot; used in Asking Allaah through good deeds</div>
+</article><article class="hadith" id="hadith_33">
+  <header>
+    <span class="file">hadith_33</span>
+    <span class="ref">Sahih Muslim 591</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_33"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ</div>
+  <div class="tr">After finishing the prayer the Prophet would say: O Allaah, You are As-Salam and from You is peace. Blessed are You, Owner of majesty and honour.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Thawban &middot; Sahih &middot; used in Allaah is Al-Quddus and As-Salam</div>
+</article><article class="hadith" id="hadith_34">
+  <header>
+    <span class="file">hadith_34</span>
+    <span class="ref">Sunan Abu Dawud 4700</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_34"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">إِنَّ أَوَّلَ مَا خَلَقَ اللَّهُ الْقَلَمَ فَقَالَ لَهُ اكْتُبْ. قَالَ رَبِّ وَمَاذَا أَكْتُبُ قَالَ اكْتُبْ مَقَادِيرَ كُلِّ شَىْءٍ حَتَّى تَقُومَ السَّاعَةُ</div>
+  <div class="tr">The first thing Allaah created was the Pen. He said to it: write. It said: what shall I write? He said: write what will be until the Day of Resurrection.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Ubadah ibn As-Samit &middot; Sahih &middot; used in The Pen and the Preserved Tablet</div>
+</article><article class="hadith" id="hadith_35">
+  <header>
+    <span class="file">hadith_35</span>
+    <span class="ref">Sahih Al-Bukhari 50</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_35"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ</div>
+  <div class="tr">Jibreel asked about the Hour, and the Prophet said: the one asked knows no more than the one asking.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in The signs of the Hour</div>
+</article><article class="hadith" id="hadith_36">
+  <header>
+    <span class="file">hadith_36</span>
+    <span class="ref">Sahih Muslim 183</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_36"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَيَمُرُّ الْمُؤْمِنُونَ كَطَرْفِ الْعَيْنِ وَكَالْبَرْقِ وَكَالرِّيحِ وَكَالطَّيْرِ وَكَأَجَاوِيدِ الْخَيْلِ وَالرِّكَابِ</div>
+  <div class="tr">The bridge will be placed over Jahannam, and the believers will pass over it, some as fast as lightning, others as the wind, and others running.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in The Sirat, the bridge</div>
+</article><article class="hadith" id="hadith_37">
+  <header>
+    <span class="file">hadith_37</span>
+    <span class="ref">Sahih Al-Bukhari 6579</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_37"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">حَوْضِي مَسِيرَةُ شَهْرٍ، مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلاَ يَظْمَأُ أَبَدًا</div>
+  <div class="tr">My pool is a month&#x27;s journey across. Its water is whiter than milk, its fragrance better than musk, and whoever drinks from it will never thirst again.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abdullaah ibn Amr &middot; Sahih &middot; used in The Hawd, the Prophet&#x27;s pool</div>
+</article><article class="hadith" id="hadith_38">
+  <header>
+    <span class="file">hadith_38</span>
+    <span class="ref">Sahih Al-Bukhari 4712</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_38"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَأَنْطَلِقُ فَآتِي تَحْتَ الْعَرْشِ، فَأَقَعُ سَاجِدًا لِرَبِّي عَزَّ وَجَلَّ ثُمَّ يَفْتَحُ اللَّهُ عَلَىَّ مِنْ مَحَامِدِهِ وَحُسْنِ الثَّنَاءِ عَلَيْهِ شَيْئًا لَمْ يَفْتَحْهُ عَلَى أَحَدٍ قَبْلِي ثُمَّ يُقَالُ يَا مُحَمَّدُ ارْفَعْ رَأْسَكَ، سَلْ تُعْطَهْ، وَاشْفَعْ تُشَفَّعْ</div>
+  <div class="tr">People will come to me and I will say: I am for it. Then I will prostrate before my Lord, and it will be said: raise your head, ask and you will be given, intercede and your intercession will be accepted.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Anas ibn Malik &middot; Sahih &middot; used in The intercession of the Prophet ﷺ</div>
+</article><article class="hadith" id="hadith_39">
+  <header>
+    <span class="file">hadith_39</span>
+    <span class="ref">Sahih Al-Bukhari 3455</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_39"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِنَّهُ لاَ نَبِيَّ بَعْدِي</div>
+  <div class="tr">There will be no prophet after me.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Hurayrah &middot; Sahih &middot; used in The Seal of the Prophets</div>
+</article><article class="hadith" id="hadith_40">
+  <header>
+    <span class="file">hadith_40</span>
+    <span class="ref">Sahih Al-Bukhari 349</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_40"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فُرِجَ عَنْ سَقْفِ بَيْتِي وَأَنَا بِمَكَّةَ، فَنَزَلَ جِبْرِيلُ فَفَرَجَ صَدْرِي، ثُمَّ غَسَلَهُ بِمَاءِ زَمْزَمَ، ثُمَّ جَاءَ بِطَسْتٍ مِنْ ذَهَبٍ مُمْتَلِئٍ حِكْمَةً وَإِيمَانًا، فَأَفْرَغَهُ فِي صَدْرِي ثُمَّ أَطْبَقَهُ، ثُمَّ أَخَذَ بِيَدِي فَعَرَجَ بِي إِلَى السَّمَاءِ الدُّنْيَا</div>
+  <div class="tr">The Prophet was taken up to the heavens, and the prayers were made obligatory upon him and his ummah.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Anas ibn Malik &middot; Sahih &middot; used in Isra and Mi&#x27;raj as belief</div>
+</article><article class="hadith" id="hadith_41">
+  <header>
+    <span class="file">hadith_41</span>
+    <span class="ref">Sahih Al-Bukhari 2652</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_41"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ</div>
+  <div class="tr">The best of people are my generation, then those who follow them, then those who follow them.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abdullaah ibn Mas&#x27;ud &middot; Sahih &middot; used in Loving the Companions</div>
+</article><article class="hadith" id="hadith_42">
+  <header>
+    <span class="file">hadith_42</span>
+    <span class="ref">Sahih Muslim 2408</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_42"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي</div>
+  <div class="tr">I remind you of Allaah regarding the people of my household.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Zayd ibn Arqam &middot; Sahih &middot; used in The family of the Prophet ﷺ</div>
+</article><article class="hadith" id="hadith_43">
+  <header>
+    <span class="file">hadith_43</span>
+    <span class="ref">Sunan Abu Dawud 3641</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_43"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَإِنَّ الْعُلَمَاءَ وَرَثَةُ الأَنْبِيَاءِ وَإِنَّ الأَنْبِيَاءَ لَمْ يُوَرِّثُوا دِينَارًا وَلاَ دِرْهَمًا وَرَّثُوا الْعِلْمَ</div>
+  <div class="tr">The scholars are the inheritors of the prophets. The prophets did not leave behind gold or silver, they left behind knowledge.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Abu Ad-Darda &middot; Sahih &middot; used in Honouring the scholars</div>
+</article><article class="hadith" id="hadith_44">
+  <header>
+    <span class="file">hadith_44</span>
+    <span class="ref">Sahih Al-Bukhari 3445</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_44"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">لَا تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ فَإِنَّمَا أَنَا عَبْدُهُ فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ</div>
+  <div class="tr">Do not praise me excessively as the Christians praised the son of Maryam. I am only His servant, so say: the servant of Allaah and His Messenger.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Umar ibn Al-Khattab &middot; Sahih &middot; used in Not going beyond limits in praise</div>
+</article><article class="hadith" id="hadith_45">
+  <header>
+    <span class="file">hadith_45</span>
+    <span class="ref">Sunan At-Tirmidhi 2641</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_45"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">وَتَفْتَرِقُ أُمَّتِي عَلَى ثَلاَثٍ وَسَبْعِينَ مِلَّةً كُلُّهُمْ فِي النَّارِ إِلاَّ مِلَّةً وَاحِدَةً قَالُوا وَمَنْ هِيَ يَا رَسُولَ اللَّهِ قَالَ مَا أَنَا عَلَيْهِ وَأَصْحَابِي</div>
+  <div class="tr">My ummah will divide into sects. They asked which is saved, and he said: what I and my Companions are upon.</div>
+  <div class="meta">Sunan At-Tirmidhi &middot; Narrated by Abdullaah ibn Amr &middot; Hasan &middot; used in Who are Ahl as-Sunnah?</div>
+</article><article class="hadith" id="hadith_46">
+  <header>
+    <span class="file">hadith_46</span>
+    <span class="ref">Sunan Abu Dawud 547</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_46"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">فَعَلَيْكَ بِالْجَمَاعَةِ فَإِنَّمَا يَأْكُلُ الذِّئْبُ الْقَاصِيَةَ</div>
+  <div class="tr">The wolf eats only the sheep that strays. So keep to the congregation.</div>
+  <div class="meta">Sunan Abu Dawud &middot; Narrated by Abu Ad-Darda &middot; Hasan &middot; used in Staying with the Jama&#x27;ah</div>
+</article><article class="hadith" id="hadith_47">
+  <header>
+    <span class="file">hadith_47</span>
+    <span class="ref">Sahih Al-Bukhari 6104</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_47"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا</div>
+  <div class="tr">If a man says to his brother: O disbeliever, then it returns upon one of them.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abdullaah ibn Umar &middot; Sahih &middot; used in We do not call a Muslim a disbeliever</div>
+</article><article class="hadith" id="hadith_48">
+  <header>
+    <span class="file">hadith_48</span>
+    <span class="ref">Sahih Al-Bukhari 16</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_48"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ</div>
+  <div class="tr">Whoever has three qualities will taste the sweetness of Iman: that Allaah and His Messenger are more beloved to him than anything else, that he loves a person only for Allaah, and that he hates to return to disbelief as he would hate to be thrown into fire.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Anas ibn Malik &middot; Sahih &middot; used in The sweetness of Iman</div>
+</article><article class="hadith" id="hadith_49">
+  <header>
+    <span class="file">hadith_49</span>
+    <span class="ref">Sahih Muslim 34</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_49"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً</div>
+  <div class="tr">He has tasted the sweetness of faith who is pleased with Allaah as Lord, with Islam as religion, and with Muhammad as Messenger.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Al-Abbas ibn Abdul-Muttalib &middot; Sahih &middot; used in The sweetness of Iman</div>
+</article><article class="hadith" id="hadith_50">
+  <header>
+    <span class="file">hadith_50</span>
+    <span class="ref">Sunan At-Tirmidhi 3389</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_50"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا</div>
+  <div class="tr">I am pleased with Allaah as Lord, with Islam as religion, and with Muhammad as Prophet.</div>
+  <div class="meta">Sunan At-Tirmidhi &middot; Narrated by Thawban &middot; Sahih &middot; used in Being pleased with Allaah</div>
+</article><article class="hadith" id="hadith_51">
+  <header>
+    <span class="file">hadith_51</span>
+    <span class="ref">Sahih Al-Bukhari 6407</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_51"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ</div>
+  <div class="tr">The example of the one who remembers his Lord and the one who does not is like the living and the dead.</div>
+  <div class="meta">Sahih Al-Bukhari &middot; Narrated by Abu Musa Al-Ash&#x27;ari &middot; Sahih &middot; used in Dhikr, the armour of a believer</div>
+</article><article class="hadith" id="hadith_52">
+  <header>
+    <span class="file">hadith_52</span>
+    <span class="ref">Sahih Muslim 8</span><span class="chip draft">draft</span>
+    <label class="done"><input type="checkbox" data-file="hadith_52"> Recorded</label>
+  </header>
+  <div class="ar" dir="rtl" lang="ar">أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ</div>
+  <div class="tr">Iman is to believe in Allaah, His angels, His books, His messengers, the Last Day, and to believe in Qadr, its good and its bad.</div>
+  <div class="meta">Sahih Muslim &middot; Narrated by Umar ibn Al-Khattab &middot; Sahih &middot; used in My Aqeedah in one page</div>
+</article>
+<p class="secnote" style="margin-top:2rem">That is everything. Alhamdulillaah.</p>
+</div>
+<script>
+(function(){
+  var KEY = "lik_recordings_v1";
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-file]"));
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+  function paint(){
+    var n = 0;
+    boxes.forEach(function(b){
+      var on = !!done[b.dataset.file];
+      b.checked = on;
+      b.closest("article").classList.toggle("isdone", on);
+      if (on) n++;
+    });
+    document.getElementById("count").textContent = n + " of " + boxes.length + " recorded";
+    document.getElementById("fill").style.width = (100 * n / boxes.length) + "%";
+  }
+  boxes.forEach(function(b){
+    b.addEventListener("change", function(){
+      if (b.checked) done[b.dataset.file] = 1; else delete done[b.dataset.file];
+      save(); paint();
+    });
+  });
+  document.getElementById("next").addEventListener("click", function(){
+    var b = boxes.filter(function(x){ return !x.checked; })[0];
+    if (b) b.closest("article").scrollIntoView({behavior: "smooth", block: "center"});
+  });
+  document.getElementById("hide").addEventListener("click", function(){
+    var on = document.body.classList.toggle("hide");
+    this.textContent = on ? "Show all" : "Hide recorded";
+  });
+  paint();
+})();
+</script>
+</body></html>
