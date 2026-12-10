@@ -5,6 +5,7 @@ Disallow: /demo2/
 Disallow: /tester/
 Disallow: /quraan-class/support/
 Disallow: /auth/
+Disallow: /recordings/
 Disallow: /kaaba-render.html
 Disallow: /kaaba-test.html
 Disallow: /kaaba_professional.svg
