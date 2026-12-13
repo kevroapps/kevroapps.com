@@ -92,6 +92,7 @@
         <h3>If you are a teacher</h3>
         <ul>
           <li>Your name, email address and password. Your password is stored in a scrambled form that cannot be read back, by us or anyone else.</li>
+          <li>The name students and parents see for you in class chats and notifications, and when you chose it. Every teacher chooses one. It is the same in all your classes, and you can change it in Settings under "Your name".</li>
           <li>Your language and time zone, so notifications reach you in your language and lesson times are right.</li>
           <li>If you answer "About you" in Settings: whether you are a man or a woman. This is used only to decide who may message privately.</li>
           <li>Your class: subjects and books, lesson times, a lesson link if you add one, and your students' names.</li>
@@ -103,6 +104,7 @@
         <p>Your teacher adds you to the class, so most of what we keep about you was written by your teacher.</p>
         <ul>
           <li>Your name, as your teacher typed it.</li>
+          <li>A name others see in class chats and notifications, if one has been chosen, and when it was chosen. It is the same in all your classes. Under 18, your parent chooses it, never you. At 18 or over you may choose it yourself, in Settings under "Names in class". Your teacher also sees the name from the class list next to it.</li>
           <li>A few answers from your teacher: whether you are under 16, under 7, or 18 or over, and whether you are male or female. These decide whether a parent must be linked, and who may message whom.</li>
           <li>Your homework, your attendance, your hifz record, your stickers and certificates, and your Musabaqah marks.</li>
           <li>What you do in the app: homework you mark as done, comments and messages you write, and recitations you record.</li>
@@ -114,6 +116,7 @@
         <h3>If you are a parent</h3>
         <ul>
           <li>The name you give and how you are related to the child: mother, father, guardian or other.</li>
+          <li>If you choose them: the name others see for you in class chats and notifications, and a name for your child who is under 18, with when each was chosen. Each person has one name for all their classes. You can change them in Settings under "Names in class". Your child's teacher also sees the name from the class list next to your child's.</li>
           <li>Your phone number and email address, only if you choose to give them as a contact. They stay private until you choose to share them with the teacher. A student never sees them.</li>
           <li>What you do in the app: messages you write, notes that your child will be away, homework you mark as seen, and recitations you record for your child.</li>
           <li>Choices you make for your child, such as turning recitation recordings on, or opening a private conversation between your child and the teacher.</li>
@@ -147,7 +150,7 @@
 
         <h2>Notifications</h2>
         <p>To send you notifications, the app gets a notification token for your phone from Google Firebase Cloud Messaging and saves it with your account.</p>
-        <p>Our server writes each notification in your language and sends it through Google. A notification can include a name, such as your child's, the subject of the homework, and the start of a message. It can show on your lock screen.</p>
+        <p>Our server writes each notification in your language and sends it through Google. A notification can include a name, such as your child's, the subject of the homework, and the start of a message. It can show on your lock screen. Where a name has been chosen, the others in a conversation see it, there and in their notifications. Next to a parent's or a student's name, it also says which they are.</p>
         <p>You can set quiet hours and choose which kinds of notification you get in Settings, under Notifications. You can also turn them off in your phone's settings. The token is deleted when you sign out or delete your account.</p>
 
         <h2>Emails</h2>
@@ -298,6 +301,7 @@
         <h3>للمعلم</h3>
         <ul>
           <li>الاسم والبريد الإلكتروني وكلمة المرور. تُحفظ كلمة المرور بصيغة مشفّرة لا يمكن قراءتها، لا من قِبلنا ولا من قِبل غيرنا.</li>
+          <li>الاسم الذي يظهر للطلاب وأولياء الأمور في محادثات الحلقة وإشعاراتها، وتاريخ اختياره. يختاره كل معلم، وهو نفسه في جميع حلقاتك، ويمكنك تغييره من الإعدادات تحت «اسمك».</li>
           <li>اللغة والمنطقة الزمنية، لتصل الإشعارات بلغتك وتظهر مواعيد الدروس صحيحة.</li>
           <li>إن أجبت عن "عنك" في الإعدادات: هل أنت رجل أم امرأة. ويُستخدم ذلك فقط لتحديد من يمكنه المراسلة الخاصة.</li>
           <li>الحلقة نفسها: المواد والكتب، ومواعيد الدروس، ورابط الدرس إن أضفته، وأسماء الطلاب.</li>
@@ -309,6 +313,7 @@
         <p>المعلم هو من يضيف الطالب إلى الحلقة، لذا فمعظم ما نحفظه عن الطالب كتبه المعلم.</p>
         <ul>
           <li>اسم الطالب كما كتبه المعلم.</li>
+          <li>اسم يظهر للآخرين في محادثات الحلقة وإشعاراتها، إن اختير، وتاريخ اختياره. وهو نفسه في جميع حلقات الطالب. ومن كان دون الثامنة عشرة فولي أمره هو من يختاره، لا الطالب نفسه. ومن بلغ الثامنة عشرة فما فوق يمكنه أن يختاره بنفسه من الإعدادات تحت «الأسماء في الحلقة». ويرى المعلم أيضاً إلى جانبه الاسم المدوّن في قائمة الحلقة.</li>
           <li>بعض الإجابات من المعلم: هل الطالب دون السادسة عشرة، أو دون السابعة، أو في الثامنة عشرة فما فوق، وهل هو ذكر أم أنثى. وبها يتحدد هل يلزم ربط ولي أمر، ومن يراسل من.</li>
           <li>الواجبات والحضور وسجل الحفظ والملصقات والشهادات ودرجات المسابقة.</li>
           <li>ما يفعله الطالب في التطبيق: الواجبات التي يعلّم عليها بأنها أُنجزت، والتعليقات والرسائل التي يكتبها، والتلاوات التي يسجّلها.</li>
@@ -320,6 +325,7 @@
         <h3>لولي الأمر</h3>
         <ul>
           <li>الاسم الذي تكتبه وصلتك بالطفل: أم، أو أب، أو ولي أمر، أو غير ذلك.</li>
+          <li>إن اخترت: الاسم الذي يظهر لك أمام الآخرين في محادثات الحلقة وإشعاراتها، واسماً لطفلك الذي هو دون الثامنة عشرة، مع تاريخ اختيار كل منهما. لكل شخص اسم واحد في جميع حلقاته، ويمكنك تغييرهما من الإعدادات تحت «الأسماء في الحلقة». ويرى معلم طفلك أيضاً إلى جانب اسمه الاسم المدوّن في قائمة الحلقة.</li>
           <li>رقم الهاتف والبريد الإلكتروني، فقط إن اخترت إضافتهما كوسيلة تواصل. ويبقيان خاصين حتى تختار مشاركتهما مع المعلم، ولا يراهما الطالب أبداً.</li>
           <li>ما تفعله في التطبيق: الرسائل التي تكتبها، وإشعارات غياب طفلك، والواجبات التي تعلّم عليها بأنك اطّلعت عليها، والتلاوات التي تسجّلها لطفلك.</li>
           <li>اختياراتك لطفلك، مثل تشغيل تسجيلات التلاوة، أو فتح محادثة خاصة بين طفلك والمعلم.</li>
@@ -353,7 +359,7 @@
 
         <h2>الإشعارات</h2>
         <p>لإرسال الإشعارات، يحصل التطبيق على رمز إشعارات لهاتفك من خدمة Google Firebase Cloud Messaging ويحفظه مع حسابك.</p>
-        <p>يكتب خادمنا كل إشعار بلغتك ويرسله عبر Google. وقد يتضمن الإشعار اسماً، كاسم طفلك، ومادة الواجب، وبداية رسالة، وقد يظهر على شاشة القفل.</p>
+        <p>يكتب خادمنا كل إشعار بلغتك ويرسله عبر Google. وقد يتضمن الإشعار اسماً، كاسم طفلك، ومادة الواجب، وبداية رسالة، وقد يظهر على شاشة القفل. وإذا اختير اسم، رآه الآخرون في المحادثة وفي إشعاراتهم، ويبيَّن بجانب اسم ولي الأمر أو الطالب هل هو ولي أمر أم طالب.</p>
         <p>يمكنك ضبط أوقات الهدوء واختيار أنواع الإشعارات من الإعدادات، تحت "الإشعارات"، أو إيقافها من إعدادات الهاتف. ويُحذف الرمز عند تسجيل الخروج أو حذف الحساب.</p>
 
         <h2>البريد الإلكتروني</h2>
