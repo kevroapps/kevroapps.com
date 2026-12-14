@@ -100,7 +100,7 @@ const RETIRED = { c_form_note: 'obsolete contact page arrangement; the Arabic co
   h_reviews_note: 'a build note saying the parent reviews stay English-only; the Arabic home page now shows them in English with Arabic labels (Chody, 14 Nov 2026)' };
 
 // Superseded, not lost: Captain's both-stores rule (13 Nov) replaced the Android only status wording on 15 Nov 2026. The November 7 file keeps the old text as a record; Chody approved the Google Play lines on 15 Nov (chody_google_play_2026-11-15.json) and read the iPhone answer on 17 Nov (chody_iphone_2026-11-17.json).
-const SUPERSEDED = { a_lead: 'Android only status replaced', i_a5: 'iPhone answer reworded', q_a6: 'iPhone answer reworded', p_a4: 'iPhone answer reworded', p_desc: 'Android only dropped from the description', more_title: 'no location on the website (Captain, 15 Nov)', b_lead: 'no location on the website (Captain, 15 Nov)', c_lead: 'no location on the website (Captain, 15 Nov)' };
+const SUPERSEDED = { q_priv_sub: 'parent required under 18, not 16', q_a4: 'parent required under 18, not 16', a_lead: 'Android only status replaced', i_a5: 'iPhone answer reworded', q_a6: 'iPhone answer reworded', p_a4: 'iPhone answer reworded', p_desc: 'Android only dropped from the description', more_title: 'no location on the website (Captain, 15 Nov)', b_lead: 'no location on the website (Captain, 15 Nov)', c_lead: 'no location on the website (Captain, 15 Nov)' };
 
 test('only c_form_note and h_reviews_note are retired from the 74 corrections (named, with a reason), nothing else is skipped', () => {
   assert.deepEqual(Object.keys(RETIRED), ['c_form_note', 'h_reviews_note']);
@@ -360,5 +360,17 @@ test("Chody's read of the iPhone answer (live Arabic line, 17 Nov 2026) is in th
     const row = source.split(/\r?\n/).find((l) => l.startsWith(`    (${JSON.stringify(key)}, `));
     assert.ok(row && row.endsWith(`${JSON.stringify(arabic)}),`), key + ' matches Chody');
     assert.doesNotMatch(arabic, /الدوحة|قطر|[0-9]/, key + ' names no place, date or number');
+  }
+});
+
+test("the two under 16 lines of the Qur'aan Class page are Chody's words with 16 changed to 18 and nothing else", () => {
+  const corrections = JSON.parse(read('tools/arabic/chody_corrections_2026-11-07.json'));
+  const source = read('tools/arabic/ar_content.py');
+  for (const key of ['q_priv_sub', 'q_a4']) {
+    assert.ok(corrections[key].includes('دون 16 عامًا'), key + ' keeps its original wording in the November 7 record');
+    const arabic = corrections[key].replace('دون 16 عامًا', 'دون 18 عامًا');
+    const row = source.split(/\r?\n/).find((l) => l.startsWith(`    (${JSON.stringify(key)}, `));
+    assert.ok(row && row.endsWith(`${JSON.stringify(arabic)}),`), key + ' matches');
+    assert.ok(read('ar/quraan-class/index.html').includes(arabic), key + " is on the Qur'aan Class page");
   }
 });
