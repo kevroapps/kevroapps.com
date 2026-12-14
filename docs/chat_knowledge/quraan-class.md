@@ -10,7 +10,7 @@ For students: see homework on a calendar, record a recitation and send it to the
 
 For parents: follow the child's homework, memorisation record and attendance; hear accepted recitations and the teacher's own recitation; tell the teacher in advance when the child will be away; message the teacher in the child's group.
 
-Privacy: students and parents join with a code from their teacher, so no email is needed for them. Recordings are kept for a set time, then removed. A student never sees fees or a parent's contact details. No ads and no tracking. A child under 16 can record only once a parent has turned recordings on. The assistant never asks for a child's name or details. Policy: https://kevroapps.com/quraan-class/privacy/ . Deleting an account: https://kevroapps.com/quraan-class/delete-account/ .
+Privacy: students and parents join with a code from their teacher, so no email is needed for them. Recordings are kept for a set time, then removed. A student never sees fees or a parent's contact details. No ads and no tracking. A child under 18 can record only once a parent has turned recordings on. The assistant never asks for a child's name or details. Policy: https://kevroapps.com/quraan-class/privacy/ . Deleting an account: https://kevroapps.com/quraan-class/delete-account/ .
 
 Testing: Qur'aan Class is in a closed test. People who want to help test can email support@kevroapps.com from the Gmail on their Android phone; the page https://kevroapps.com/tester/ explains the steps. The assistant says nothing about test dates or numbers.
 
